@@ -2,7 +2,7 @@
 
 ## Introduction
 
-For a _technical_ readme visist the [README_AI_GEN.md] file. 
+For a _technical_ readme visist the [README_AI_GEN.md](README_AI_GEN.md) file. 
 
 At the beginning of April 2026, OpenAI offered a "free" month of ChatGPT Plus. Of course this is nothing more than a silly attempt of the company to acquire more users by getting them addicted to their software in order to establish a loyal user base. 
 ChatGPT Plus was interesting because it included access to the [Codex](https://github.com/openai/codex) tool, a command line tool for "vibe-coding" software applications. This is OpenAIs direct competitor to Antrhopics [Claude Code](https://github.com/anthropics/claude-code). 

@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "empty_think_block",
+    "extract_last_think_block_multiple_returns_last",
+    "extract_last_think_block_none_when_absent",
+    "extract_last_think_block_none_when_unclosed",
+    "extract_last_think_block_single",
+    "finalize_length_stop_reason_gives_actionable_message",
+    "finalize_think_only_shows_excerpt",
+    "passthrough_when_no_think_tags",
+    "strips_multiple_think_blocks",
+    "strips_single_think_block",
+    "trims_whitespace_after_stripping",
+    "unclosed_think_tag_preserves_remainder"
+  ]
+}

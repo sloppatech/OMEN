@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-04-13T21:25:06.219318124+00:00",
+  "input_hashes": {
+    "src/vectordb/mod/GenericHit.md": "dd5797d1e034912b56e3c80a0fb99fbb2d8e03d5a4f4728c09954314a89cab84",
+    "src/vectordb/mod/MemoryHit.md": "448df3e2fd33871477c6c18370cb15208e62b59efed0481e5ecabbf0c5e63f0c",
+    "src/vectordb/mod/Payload.md": "3b1f82505361bf760a5d48430b23794dcbbc37c56ff60b86630ce9c56346c4de",
+    "src/vectordb/mod/SearchResponse.md": "e20bcfdf89f838bf71beb58bb52f28fcccf2aaab5899bc9fba76b6706457ce19",
+    "src/vectordb/mod/SearchResponseGeneric.md": "7b5ce180abf7ae2feadaf0a49585ffe96e5e94f54847dbc1ec13b26491c5c482",
+    "src/vectordb/mod/SearchResult.md": "f2c2588b81e830309e6c311751fd0be7cb1546af857783c14c232366152e06ac",
+    "src/vectordb/mod/SearchResultGeneric.md": "8ddb320461eb5440e6e28e570ce5d26372b5a4c3a411f5e7f79d76d004298e43",
+    "src/vectordb/mod/VectorDb.md": "f2da728c77112a82fc5735a732cd7a0156fca8b8af149407dac095461aacbe4a",
+    "src/vectordb/mod/collection_url.md": "1a1723574c491faed217bb573a0206a5ddd4d1ed29b2f5d4d0104310301ed3fb",
+    "src/vectordb/mod/embed_model_id.md": "f761bd049feba085981534ed52bed5b9baf5ca2dca1e62cc47c97158fcb1619f",
+    "src/vectordb/mod/ensure_collection.md": "5250634bbfdfd9602daf856ea34b9903a990cbc6c532af957aa3809c7eb9e2c6",
+    "src/vectordb/mod/ensure_embed_model_loaded.md": "ce9bbb706fe19893d94586922ceac677a20c0c9926e58b64a105ff9c30e2862c",
+    "src/vectordb/mod/health_check.md": "223fdd4259bd2725d5f018a92ad1919038457d083580f196afc840cfc4ec8102",
+    "src/vectordb/mod/new.md": "908720771d84fbd7402c4943fa845cb2dcf23576451f0265c29c977b507fea83",
+    "src/vectordb/mod/point_id_falls_back_to_text_when_id_missing.md": "21e9c252d3af850c743b9cd6720632789036405adc623174fe3524798e58792a",
+    "src/vectordb/mod/point_id_for_payload.md": "ffccc909fcaba59153ebd0486f9d8ef4be3ef4893fd1a190add927d3a80df04d",
+    "src/vectordb/mod/point_id_uses_payload_id_when_present.md": "55d0624a5f9da57361548a4ffcd8e998771b660b52424b01aed50a303846fcc1",
+    "src/vectordb/mod/qdrant_point_id.md": "98d659b777f680355ac743d749fa4602d28da3256d3f4c1e422f51b41a242e35",
+    "src/vectordb/mod/render_context_snippets.md": "2adf34ebcf209525523ef703cc680f0ba70a9cd15adcf9762a10ce19e92a36ed",
+    "src/vectordb/mod/search.md": "b170ce8914400ecca5d28bc0822084109b675fc4a68273227bd0b56cd71c1634",
+    "src/vectordb/mod/search_generic.md": "89d81dae28a0bad0aeef0c6c98323876c99bc18ae06a343f1dfbaa9073f11db9",
+    "src/vectordb/mod/upsert_payload.md": "47632202c08a60b14e68344430024dbf34bbc769fe9c31721b8e8d8f18059f1d",
+    "src/vectordb/mod/upsert_text.md": "6001cfb24efce60aed49c5338155c03a761c08b6d38a54ff9d9bafb86728ebad"
+  }
+}

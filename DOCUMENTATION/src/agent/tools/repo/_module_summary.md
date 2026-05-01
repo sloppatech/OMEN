@@ -1,0 +1,56 @@
+# Module: `src/agent/tools/repo`
+
+## Purpose
+This module provides a suite of tools for interacting with code repositories, enabling file system inspection, version control operations (Git), and code content analysis. It facilitates symbol lookup, text search via regex, and diff generation to support agent workflows like reviewing changes or locating specific code elements without direct file modification capabilities during discovery phases.
+
+## Architecture
+The module follows a plugin-based architecture where each tool is represented by a distinct marker struct (`CodebaseSearchTool`, `GitDiffTool`, etc.) serving as a type identifier for the agent framework's dispatch logic. Core functionality is implemented via associated functions: - **`description`**: Returns human-readable summaries of capabilities and usage modes. - **`execute`**: Performs the actual operation (e.g., running Git commands, querying Postgres backends, or computing LCS-based diffs) with security path validation. - **`name`**: Provides unique identifiers for tool registration (e.g., "git_diff", "grep_files"). - **`schema`**: Defines JSON Schema objects to validate input parameters like search patterns, file paths, and commit limits before execution. Specific logic includes an LCS-based algorithm (`unified_diff_hunks`) for generating readable diff hunks with context lines, and a symbol database query mechanism supporting exact/prefix matching filtered by kind. The `Op` enum standardizes diff output representation (Same, Del, Add) using line indices.
+
+## Key Components
+
+| Name | Kind | Role |
+|------|------|------|
+| [`Op`](file_diff/Op.md) | `enum` | Defines operations resulting from a file comparison diff process. `Same` indicates identical line ranges using start and end indices, while `Del` and `Add` represent removed or inserted line indices respectively. |
+| [`description`](codebase_search/description.md) | `fn` | Retrieves a textual explanation of the codebase search tool's capabilities and usage modes. |
+| [`description`](codebase_search_symbol/description.md) | `fn` | Returns a concise summary of this tool's purpose, which is to perform an exact symbol lookup by name within the codebase index. This method is optimized for finding specific symbols like functions, structs, or traits when their names are known precisely. |
+| [`description`](file_diff/description.md) | `fn` | Returns a text string explaining that this tool shows a unified diff between the current file content and a proposed new version. It is designed for previewing changes before executing `write_file` or `search_replace` operations. |
+| [`description`](git_diff/description.md) | `fn` | Returns a human-readable summary explaining the tool's purpose and available options. |
+| [`description`](git_log/description.md) | `fn` | Returns a text string that describes the purpose of this tool, which is to show git commit logs. The returned description includes details about the output format: commit hash, author, date, and subject for recent commits. |
+| [`description`](git_status/description.md) | `fn` | Returns the help text associated with this tool, indicating that it shows the working tree status including staged, unstaged, and untracked files. This is functionally equivalent to running `git status --short`. |
+| [`description`](grep_files/description.md) | `fn` | Returns a detailed usage guide for the tool, explaining that it searches file contents using regex patterns and returns matching lines with paths and line numbers. It emphasizes using this function for discovery rather than replacement and notes support for `.gitignore`, file globs, result limits, context lines, and case-insensitive search. |
+| [`execute`](codebase_search/execute.md) | `fn` | Executes a fuzzy search on code symbols and full-text chunks within the configured storage backend. It supports filtering by path and limiting results, returning formatted search outputs or an error if Postgres is not used. |
+| [`execute`](codebase_search_symbol/execute.md) | `fn` | Searches the codebase symbol database for symbols matching a specified name and optional kind filter. It supports exact or partial (prefix) matching and returns formatted results including path, line numbers, and signatures from a PostgreSQL backend. |
+| [`execute`](file_diff/execute.md) | `fn` | Generates a unified diff between the current file content and proposed new content after validating the path against security constraints. Returns a formatted string detailing line-level changes or indicating if no differences exist. |
+| [`execute`](git_diff/execute.md) | `fn` | Executes a `git diff` command based on provided arguments to show differences between commits or working tree states. Validates paths for security before execution and returns the diff output as a string. |
+| [`execute`](git_log/execute.md) | `fn` | Executes a `git log` command with configurable parameters to retrieve commit history from a repository. It validates the target path against security rules and formats the output based on user preferences. |
+| [`execute`](git_status/execute.md) | `fn` | Executes the `git status --short --branch` command within a validated directory path. Returns a clean message if no changes exist, or the formatted git output otherwise. |
+| [`execute`](grep_files/execute.md) | `fn` | Executes a file search operation using regex pattern matching across files in specified directories. Returns formatted match results with line numbers and context, or an appropriate message when no matches are found. Supports path validation via security configuration and configurable result limits. |
+| [`name`](codebase_search/name.md) | `fn` | Returns the unique identifier string for this tool instance. |
+| [`name`](codebase_search_symbol/name.md) | `fn` | Returns the unique identifier string used to register this tool within the agent framework. |
+| [`name`](file_diff/name.md) | `fn` | Retrieves the unique identifier string for this tool instance, which is used to reference the file comparison functionality. |
+| [`name`](git_diff/name.md) | `fn` | Returns the unique identifier string for the tool, which is "git_diff". This allows the agent to recognize and dispatch operations related to repository differences. |
+| [`name`](git_log/name.md) | `fn` | Retrieves the unique identifier string associated with this tool instance for registry identification. |
+| [`name`](git_status/name.md) | `fn` | Returns the unique identifier string associated with this tool implementation. |
+| [`name`](grep_files/name.md) | `fn` | Returns the unique identifier string associated with the grep_files tool instance. |
+| [`schema`](codebase_search/schema.md) | `fn` | Returns a JSON Schema object defining the input parameters for the codebase search tool. It validates required fields and describes optional configuration for query modes, path filtering, and result limits. |
+| [`schema`](codebase_search_symbol/schema.md) | `fn` | Returns the JSON schema defining the parameters required by the codebase symbol search tool. This schema specifies validation rules, data types, and descriptions for input arguments like `name`, `kind`, `exact`, and `max_results`. |
+| [`schema`](file_diff/schema.md) | `fn` | Returns a JSON schema object defining the expected input parameters for the file difference operation, including path, new content, and context lines. |
+| [`schema`](git_diff/schema.md) | `fn` | Returns a JSON Schema object describing the parameters for the `git_diff` tool. It defines optional fields for repository path, staging state, commit range, file filtering, and context lines. |
+| [`schema`](git_log/schema.md) | `fn` | Returns a JSON schema object defining the parameters for the git log tool. It specifies valid properties such as repository path, commit count limits, branch selection, file filtering, and output formatting options. |
+| [`schema`](git_status/schema.md) | `fn` | Returns a JSON Schema definition describing the input parameters for the git status tool. It defines an optional `path` object representing the repository root. |
+| [`schema`](grep_files/schema.md) | `fn` | Returns a JSON Schema object describing the required and optional parameters for the file search tool. The returned schema defines fields such as the regex pattern, search path, file glob filters, and result limiting options. |
+| [`unified_diff_hunks`](file_diff/unified_diff_hunks.md) | `fn` | Computes a unified diff between two text sequences using an LCS-based algorithm and returns the result as a formatted string containing hunks. The function groups changes into chunks separated by `ctx` lines of context to improve readability. |
+| [`CodebaseSearchSymbolTool`](codebase_search_symbol/CodebaseSearchSymbolTool.md) | `struct` | A marker struct representing the tool used to perform symbol searches within a codebase. It serves as an empty type to implement trait bounds or identify specific tool capabilities in the agent architecture. |
+| [`CodebaseSearchTool`](codebase_search/CodebaseSearchTool.md) | `struct` | A marker type representing a tool designed for searching codebases. This empty struct acts as a type identifier to dispatch specific search logic within the agent's tool execution framework. |
+| [`FileDiffTool`](file_diff/FileDiffTool.md) | `struct` | A placeholder struct representing the `FileDiffTool` agent tool interface. It currently holds no state or methods, serving as a type marker for diff operations within the repository context. |
+| [`GitDiffTool`](git_diff/GitDiffTool.md) | `struct` | Represents a stateless tool used for executing and displaying Git repository diff operations within the agent framework. |
+| [`GitLogTool`](git_log/GitLogTool.md) | `struct` | Represents a tool component responsible for accessing and managing git log information within the agent system. Provides a unit struct marker for repository logging operations. |
+| [`GitStatusTool`](git_status/GitStatusTool.md) | `struct` | A unit struct representing a tool interface for querying repository status information via Git commands within the agent framework. |
+| [`GrepFilesTool`](grep_files/GrepFilesTool.md) | `struct` | An empty marker type representing the `GrepFiles` tool in the repository agent. It serves as a placeholder for the implementation logic that follows in related modules. |
+
+## Dependencies
+- None extracted.
+
+
+## Entry Points
+- **Codebase Search**: `CodebaseSearchTool` (struct), `execute` (fuzzy search/full-text chunks), `schema` (query modes/path filtering). - **Symbol Lookup**: `CodebaseSearchSymbolTool` (struct), `execute` (name/kind filter, path/line/signature output). - **File Comparison**: `FileDiffTool` (struct), `execute` (unified diff preview), `description` (preview changes before write/search_replace). - **Git Operations**: - Diff: `GitDiffTool` (struct), `execute` (`git diff` command), `schema` (staging/commit range filters). - Log: `GitLogTool` (struct), `execute` (`git log` with formatting), `name` ("git_log"). - Status: `GitStatusTool` (struct), `execute` (`git status --short --branch`). - **File Search**: `GrepFilesTool` (struct), `execute` (regex pattern matching, `.gitignore` support), `schema` (glob filters/result limits).

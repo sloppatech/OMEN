@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "ArtifactDrawState",
+    "draw_artifact",
+    "draw_host_input",
+    "draw_input",
+    "draw_terminal",
+    "draw_tool_browse_tab",
+    "draw_tool_log_tab",
+    "draw_tool_pane"
+  ]
+}

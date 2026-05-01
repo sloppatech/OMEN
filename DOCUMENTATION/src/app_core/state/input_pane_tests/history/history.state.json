@@ -1,0 +1,6 @@
+{
+  "completed": [
+    "strips_legacy_prefixed_retrieval_context_from_user_history_view",
+    "trims_assistant_leading_and_trailing_newlines_in_history_view"
+  ]
+}

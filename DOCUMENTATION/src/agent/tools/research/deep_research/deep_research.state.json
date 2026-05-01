@@ -1,0 +1,14 @@
+{
+  "completed": [
+    "DeepResearchTool",
+    "description",
+    "do_llm_complete",
+    "execute",
+    "generate_sub_queries",
+    "name",
+    "research_llm_complete",
+    "schema",
+    "summarize_source",
+    "synthesize_report"
+  ]
+}

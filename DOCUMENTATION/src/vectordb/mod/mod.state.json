@@ -1,0 +1,27 @@
+{
+  "completed": [
+    "GenericHit",
+    "MemoryHit",
+    "Payload",
+    "SearchResponse",
+    "SearchResponseGeneric",
+    "SearchResult",
+    "SearchResultGeneric",
+    "VectorDb",
+    "collection_url",
+    "embed_model_id",
+    "ensure_collection",
+    "ensure_embed_model_loaded",
+    "health_check",
+    "new",
+    "point_id_falls_back_to_text_when_id_missing",
+    "point_id_for_payload",
+    "point_id_uses_payload_id_when_present",
+    "qdrant_point_id",
+    "render_context_snippets",
+    "search",
+    "search_generic",
+    "upsert_payload",
+    "upsert_text"
+  ]
+}

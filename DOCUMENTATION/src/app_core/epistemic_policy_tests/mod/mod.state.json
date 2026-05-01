@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "aggressive_single_trigger_yields_challenge",
+    "calibrated_single_trigger_yields_uncertainty_not_challenge",
+    "calibrated_two_triggers_yields_challenge",
+    "cfg",
+    "challenge_carries_trigger_reasons",
+    "crisis_signal_is_fast_path_to_deescalate_regardless_of_mode",
+    "emotional_escalation_is_fast_path_to_deescalate",
+    "proceed_when_disabled",
+    "proceed_when_mode_off",
+    "proceed_with_no_signals",
+    "repeated_validation_plus_authority_externalizes_when_required",
+    "repeated_validation_plus_contrary_evidence_refuses_validation",
+    "signals"
+  ]
+}

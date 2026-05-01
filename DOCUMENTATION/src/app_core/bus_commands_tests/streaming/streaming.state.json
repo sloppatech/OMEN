@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "test_cancel_generation_publishes_event",
+    "test_complete_chat_streams_and_publishes",
+    "test_full_event_command_state_cycle"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "completed": [
+    "ScpBuildTool",
+    "description",
+    "estimate_tokens_heuristic",
+    "execute",
+    "name",
+    "normalize_ranges",
+    "parse_file_ranges",
+    "ranges_for_file",
+    "schema",
+    "slice_lines_with_markers"
+  ]
+}

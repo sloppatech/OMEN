@@ -1,0 +1,20 @@
+{
+  "completed": [
+    "apply_profile_to_artifact",
+    "artifact_assembly_plan",
+    "artifact_kind_from_label",
+    "assemble_prompt_artifacts",
+    "clear_turn_local_artifacts",
+    "contains_any_ascii",
+    "forced_raw_kind_set",
+    "inject_visible_role_labels",
+    "last_assembly_snapshot",
+    "last_seen_hash_for",
+    "messages_for_llm",
+    "prompt_artifact_candidates",
+    "record_seen_file",
+    "register_turn_artifact",
+    "seen_artifact_count",
+    "select_assembly_profile"
+  ]
+}

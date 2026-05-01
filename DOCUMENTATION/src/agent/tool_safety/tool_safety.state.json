@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "get_injection_patterns",
+    "sanitize_surrogates",
+    "scan_for_injection"
+  ]
+}

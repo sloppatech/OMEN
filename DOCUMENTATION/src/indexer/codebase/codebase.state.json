@@ -1,0 +1,20 @@
+{
+  "completed": [
+    "CodebaseIndexer",
+    "IndexState",
+    "PathAndCacheKey",
+    "RefreshIndexResults",
+    "add_tag",
+    "add_tag_in_tx",
+    "compute_cache_key",
+    "compute_diff",
+    "delete_file",
+    "init_tables",
+    "load",
+    "new",
+    "refresh",
+    "remove_tag",
+    "save_chunks_batch",
+    "save_symbols_batch"
+  ]
+}

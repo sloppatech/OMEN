@@ -1,0 +1,6 @@
+{
+  "completed": [
+    "scan_for_injection_detects_common_patterns_case_insensitive",
+    "scan_for_injection_returns_none_for_benign_text"
+  ]
+}

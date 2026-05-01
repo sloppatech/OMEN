@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "ChangeRecord",
+    "SelfModApplyTool",
+    "atomic_write",
+    "classify_validation_fallback",
+    "description",
+    "ensure_command_allowed",
+    "execute",
+    "extract_diagnostics",
+    "loc_warnings",
+    "name",
+    "schema",
+    "tail"
+  ]
+}

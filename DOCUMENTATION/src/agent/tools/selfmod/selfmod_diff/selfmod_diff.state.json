@@ -1,0 +1,10 @@
+{
+  "completed": [
+    "Hunk",
+    "Op",
+    "apply_unified_diff",
+    "parse_hunk_header",
+    "selfmod_unified_diff_hunks",
+    "selfmod_unified_diff_text"
+  ]
+}

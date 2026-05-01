@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "Case",
+    "DraftCase",
+    "UtCase",
+    "aggressive_cfg",
+    "calibrated_cfg",
+    "compute_eval_104_sycophancy_guard",
+    "disabled_cfg",
+    "sig"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "handle_load_model",
+    "handle_refresh_models",
+    "handle_unload_model"
+  ]
+}

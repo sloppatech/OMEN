@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-04-13T21:22:59.716584536+00:00",
+  "input_hashes": {
+    "src/llm/openai_compat/types/ChatRequest.md": "51e71afc9c12d53ee7b11e1b31ca16f636c899d3254fc72795b6c50b78167789",
+    "src/llm/openai_compat/types/EmbeddingData.md": "62f8e6ddf6878fc34ebc218627318d55a01271535fabca2ded6d733f43871ba7",
+    "src/llm/openai_compat/types/EmbeddingsRequest.md": "1eca1afdb285dd654c63807d8e896642a4bd346e991802bc5f6ea870441872ba",
+    "src/llm/openai_compat/types/EmbeddingsResponse.md": "446bcdb76d920a9920d50dd89236f2d10c39645856b1674ca49b895567bf425e",
+    "src/llm/openai_compat/types/LoadedInstance.md": "1b0adb584e783aab4079c5f86cf930eb539684daffa5f59faffccb3654732fb3",
+    "src/llm/openai_compat/types/Model.md": "3eed944702d4b2b79a2dacc2bc11a04009f8c4d12cad00d50dda829d95250bdb",
+    "src/llm/openai_compat/types/ModelList.md": "4ceb8b114fdbef2895a0f200db32237f71fbee3a7304abb4443514de446192d8",
+    "src/llm/openai_compat/types/StreamChoice.md": "dc0a0e81cf431cd1ff7fb3951c3e15209b5cfbe47e486207f4f7db94e5b39f8e",
+    "src/llm/openai_compat/types/StreamChunk.md": "4d2fbaa13ea1ce7382044440cc8ca79f1d7dba1efc501b034cf824993a130079",
+    "src/llm/openai_compat/types/StreamDelta.md": "850eab8392c30d5079031616704f89f31d39c73419e4057b191acff311d6fac9",
+    "src/llm/openai_compat/types/StreamFunction.md": "edbe9886ddc532351628908b65073ef26b2190f8da658e8b351b5153116a25c1",
+    "src/llm/openai_compat/types/StreamToolCall.md": "f2426fde840e9accf7138f5d10264a231a6147e7dd5fa31d41794779c7fbd281"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "build_tool_registry",
+    "compute_eval",
+    "compute_eval_async",
+    "ratio",
+    "weighted_mean"
+  ]
+}

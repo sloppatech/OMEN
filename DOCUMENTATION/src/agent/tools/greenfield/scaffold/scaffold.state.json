@@ -1,0 +1,8 @@
+{
+  "completed": [
+    "ScaffoldGenerator",
+    "generate",
+    "generate_baseline_test",
+    "run_command"
+  ]
+}

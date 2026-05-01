@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "ScriptTool",
+    "ScriptToolManifest",
+    "description",
+    "execute",
+    "load_script_tools",
+    "name",
+    "schema"
+  ]
+}

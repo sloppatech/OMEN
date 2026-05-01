@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-04-13T21:18:03.260752071+00:00",
+  "input_hashes": {
+    "src/app_core/state/archon_tests/health_overlay/health_overlay_tab_and_scroll_are_sovereign.md": "0e513d9ed6270f80199082fee282ca5870a55a1b2a5978edc500cb967fe5d460",
+    "src/app_core/state/archon_tests/menu/menu_state_is_sovereign.md": "bca1366c3bba9a8c1c5e967f8020f611d761cbd5162b5fc96cb8df1b99fdd732",
+    "src/app_core/state/archon_tests/model_prompt/model_prompt_is_sovereign.md": "ec51008d456c4a946d8d2dfcae21228303fc01a46a0e824eac9b225ad8e452c9",
+    "src/app_core/state/archon_tests/state_synced_noop/state_synced_event_is_a_reducer_noop.md": "bff0e0e4db2c92886f67f1c675da3768c6bb86e321912fa1f37ff50d8d67c75f",
+    "src/app_core/state/archon_tests/structured_context/structured_context_injected_is_recorded.md": "046c7f10153afc38ae6aa3ca41c8b20f6547e3a74ab01295ffd273064da2120d",
+    "src/app_core/state/archon_tests/tool_prompt/tool_prompt_is_sovereign.md": "fc40fe4a53ddaf488fa0e256feaa9503d028c83a052f8c44c5dbe248a024a0b7"
+  }
+}

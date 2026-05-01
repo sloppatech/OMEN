@@ -1,0 +1,20 @@
+{
+  "completed": [
+    "MockLlm",
+    "RepairReport",
+    "ToolSchema",
+    "chat_complete",
+    "chat_complete_stream",
+    "embeddings",
+    "extract_first_json_object",
+    "list_model_inventory",
+    "list_models",
+    "load_model",
+    "repair_calls_if_needed",
+    "repair_fills_missing_required_field",
+    "repair_tool_call_args_if_needed",
+    "schema_map_by_tool_name",
+    "unload_model",
+    "validate_args_basic"
+  ]
+}

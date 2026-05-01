@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "ChallengeMode",
+    "EpistemicPolicy",
+    "EpistemicSignals",
+    "PolicyOutcome",
+    "TriggerReason",
+    "decide",
+    "fmt",
+    "from_config",
+    "is_empty",
+    "is_high_risk",
+    "label",
+    "suggested_external_paths"
+  ]
+}

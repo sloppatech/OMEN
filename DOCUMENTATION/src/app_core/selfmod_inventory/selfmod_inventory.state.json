@@ -1,0 +1,24 @@
+{
+  "completed": [
+    "SelfModPlan",
+    "SessionLastSelfModPlan",
+    "get_plan_from_config",
+    "get_session_last_plan_from_config",
+    "init_from_config",
+    "insert_plan_from_config",
+    "postgres_get_plan",
+    "postgres_get_session_last_plan",
+    "postgres_init",
+    "postgres_insert_plan",
+    "postgres_set_session_last_plan",
+    "postgres_update_plan_status",
+    "set_session_last_plan_from_config",
+    "sqlite_get_plan",
+    "sqlite_get_session_last_plan",
+    "sqlite_init",
+    "sqlite_insert_plan",
+    "sqlite_set_session_last_plan",
+    "sqlite_update_plan_status",
+    "update_plan_status_from_config"
+  ]
+}

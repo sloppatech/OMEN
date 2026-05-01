@@ -1,0 +1,6 @@
+{
+  "completed": [
+    "permissive_security",
+    "scp_build_is_deterministic_over_file_order_and_paths"
+  ]
+}

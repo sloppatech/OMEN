@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "draw_config_buttons",
+    "draw_config_detail",
+    "draw_config_editor",
+    "draw_config_picker",
+    "draw_config_view"
+  ]
+}

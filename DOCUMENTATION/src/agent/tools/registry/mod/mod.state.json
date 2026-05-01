@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "ToolRegistry",
+    "call",
+    "current_mcp_version",
+    "get_schemas",
+    "mcp_descriptions",
+    "new",
+    "set_mcp_tools"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "ContextAssembler",
+    "DropReason",
+    "DroppedArtifact",
+    "PromptAssemblyPlan",
+    "assemble",
+    "fmt",
+    "new",
+    "summary",
+    "total_tokens",
+    "with_dedup",
+    "with_forced_raw_kinds"
+  ]
+}

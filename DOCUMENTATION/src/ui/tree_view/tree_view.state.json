@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "Node",
+    "NodeKind",
+    "TreeView",
+    "draw",
+    "move_down",
+    "move_up",
+    "new",
+    "refresh",
+    "scan_dir",
+    "selected_node",
+    "toggle"
+  ]
+}

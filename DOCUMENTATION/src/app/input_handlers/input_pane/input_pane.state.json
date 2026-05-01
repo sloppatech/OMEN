@@ -1,0 +1,14 @@
+{
+  "completed": [
+    "build_turn_context",
+    "handle_input_pane_input",
+    "handle_paste_input",
+    "model_switch_prompt_target",
+    "present_model_prompt",
+    "rename_first_session_from_input",
+    "should_prompt_for_missing_model",
+    "start_chat_turn",
+    "submit_input_buffer",
+    "sync_input_to_archon"
+  ]
+}

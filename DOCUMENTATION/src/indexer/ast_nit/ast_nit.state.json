@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "AstNitOptions",
+    "AstNitStats",
+    "compact_leaf_text",
+    "default",
+    "emit_node",
+    "escape_quotes",
+    "is_lexeme_node",
+    "rust_ast_nit_contains_identifier_lexemes",
+    "rust_ast_nit_is_deterministic",
+    "rust_ast_nit_snapshot_small_snippet",
+    "serialize_rust_ast_nit"
+  ]
+}

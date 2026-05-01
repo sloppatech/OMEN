@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "finish_drops_incomplete_control_marker",
+    "strips_gemma4_turn_markers",
+    "strips_gemma_turn_markers",
+    "strips_harmony_markers_and_suppresses_analysis",
+    "strips_split_channel_thought_and_keeps_final_text"
+  ]
+}

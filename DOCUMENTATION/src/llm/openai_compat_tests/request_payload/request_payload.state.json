@@ -1,0 +1,6 @@
+{
+  "completed": [
+    "chat_request_omits_empty_stop_sequences",
+    "chat_request_serializes_stop_sequences"
+  ]
+}

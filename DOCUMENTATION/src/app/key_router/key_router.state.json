@@ -1,0 +1,18 @@
+{
+  "completed": [
+    "handle_artifact_ctrl_shortcuts",
+    "handle_config_overlay",
+    "handle_ctrl_k_prefix",
+    "handle_ctrl_pane_navigation",
+    "handle_docs_ingest_input",
+    "handle_generation_interrupt",
+    "handle_global_shortcuts_and_focus",
+    "handle_host_input",
+    "handle_key",
+    "handle_mcp_servers_overlay",
+    "handle_pending_model_change",
+    "handle_security_overlay",
+    "handle_sessions_overlay",
+    "handle_tool_confirm_overlay"
+  ]
+}

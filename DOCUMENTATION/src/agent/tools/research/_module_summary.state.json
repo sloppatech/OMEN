@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-04-13T21:14:02.550085654+00:00",
+  "input_hashes": {
+    "src/agent/tools/research/deep_research/DeepResearchTool.md": "174b0d1a89ddb977b8e87c11d7e5e6ec5478ecd845151ba7a1d56c63c81e257c",
+    "src/agent/tools/research/deep_research/description.md": "a3d06f93e2b2a60c104569f15a202c54fb24e1653b5a5b298bf7c8d502f8bab9",
+    "src/agent/tools/research/deep_research/do_llm_complete.md": "3c8f31823c12f9d7647f599e9c47a6f41853c52be482e1f4e76eda1a96371999",
+    "src/agent/tools/research/deep_research/execute.md": "6818c6f31c4f98a6f300b5523c6683b1ff63a0fe88e1e1da11151371389d400a",
+    "src/agent/tools/research/deep_research/generate_sub_queries.md": "d6457c58e1eb9bf88ccda8626f2771d658678b1355e5cf1d528cc06ca4badd0d",
+    "src/agent/tools/research/deep_research/name.md": "746d6656e1b7b5a9f2c436e6deb74ea0a9b7ccff861d8eef16df5814231ae306",
+    "src/agent/tools/research/deep_research/research_llm_complete.md": "f3af4779fb251df3ddb76e7de4b7963567e24143705d9ad62004b1c23560cf72",
+    "src/agent/tools/research/deep_research/schema.md": "4d14c06134e29ed9932d586d876565f68e865c32ae4779173a9c13687aca28f0",
+    "src/agent/tools/research/deep_research/summarize_source.md": "a8a1f53c9278485da56e69c05335758e43a127f95b1dda37731f807fb643e80f",
+    "src/agent/tools/research/deep_research/synthesize_report.md": "737211c50df217997e8da53388455ef84cd4e9ec251eea40b86ef268e06446d3"
+  }
+}

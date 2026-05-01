@@ -1,0 +1,8 @@
+{
+  "completed": [
+    "FilePlan",
+    "FilePlanItem",
+    "extract_query_tokens",
+    "plan_files_for_query"
+  ]
+}

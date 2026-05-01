@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "AppEvent",
+    "DomainEvent",
+    "SystemEvent",
+    "UIEvent",
+    "app_event_serialization_preserves_structured_payloads",
+    "category",
+    "deserialize",
+    "serialize"
+  ]
+}

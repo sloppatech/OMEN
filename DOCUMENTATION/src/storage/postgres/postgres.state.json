@@ -1,0 +1,26 @@
+{
+  "completed": [
+    "PostgresStorage",
+    "connect",
+    "create_session",
+    "create_session_2",
+    "delete_session",
+    "delete_session_2",
+    "init",
+    "list_sessions",
+    "list_sessions_2",
+    "load_session_history",
+    "load_session_history_2",
+    "load_session_summary",
+    "load_session_summary_2",
+    "messages_table",
+    "rename_session",
+    "rename_session_2",
+    "save_message",
+    "save_message_2",
+    "save_session_summary",
+    "save_session_summary_2",
+    "sessions_table",
+    "validate_ident"
+  ]
+}

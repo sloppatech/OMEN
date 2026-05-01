@@ -1,0 +1,19 @@
+{
+  "completed": [
+    "ProbeMonitorState",
+    "ProbeTransition",
+    "VerifierSidecarStatus",
+    "apply_probe_result",
+    "consecutive_failures_mark_probe_offline_and_later_recover",
+    "monitor_probe_endpoint",
+    "probe_health",
+    "publish_sidecar_output",
+    "run",
+    "run_managed",
+    "run_probe_only",
+    "run_probe_only_with_timing",
+    "single_transient_failure_does_not_mark_probe_offline",
+    "spawn_output_forwarder",
+    "wait_for_probe_ready"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "aggressive_mode_includes_threshold_note",
+    "body_fits_within_1500_chars",
+    "build_body",
+    "build_section",
+    "calibrated_mode_does_not_include_aggressive_note",
+    "cfg",
+    "idempotent_second_call_does_not_duplicate",
+    "inject_if_missing",
+    "injects_when_enabled_calibrated",
+    "no_injection_when_disabled",
+    "no_injection_when_mode_off",
+    "short_hash",
+    "sys"
+  ]
+}

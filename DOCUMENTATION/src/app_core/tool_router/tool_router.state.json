@@ -1,0 +1,14 @@
+{
+  "completed": [
+    "HeuristicToolRouter",
+    "RouterDecision",
+    "RouterIntent",
+    "ToolRouter",
+    "contains_any",
+    "decide",
+    "router_detects_docs_intent",
+    "router_detects_edit_patch_intent",
+    "router_detects_indexing_intent",
+    "router_prompt_for_allowlist"
+  ]
+}

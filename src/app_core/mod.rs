@@ -1,0 +1,33 @@
+pub mod agent_orchestrator;
+pub mod archon;
+pub mod audit;
+pub mod bus;
+pub mod bus_commands;
+pub mod command_output;
+pub mod commands;
+pub mod context_artifacts;
+pub mod context_pipeline;
+pub mod epistemic_analyzer;
+pub mod epistemic_policy;
+pub mod events;
+pub mod health_logs;
+pub mod input;
+pub mod interfaces;
+pub mod llm_tool_calls;
+pub mod markdown;
+pub mod markdown_export;
+pub mod model_ids;
+pub mod multi_agent;
+pub mod prompt_assembly;
+pub mod registry;
+pub mod scp_inventory;
+pub mod selfmod_inventory;
+pub mod state;
+pub mod tool_arg_emitter;
+pub mod tool_policy;
+pub mod tool_router;
+pub mod tool_side_effects;
+pub mod verifier_sidecar;
+
+#[cfg(test)]
+mod guardrails_tests;

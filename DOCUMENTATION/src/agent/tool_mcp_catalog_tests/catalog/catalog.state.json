@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "DummyTool",
+    "description",
+    "descriptions_include_all_tools",
+    "execute",
+    "name",
+    "schema",
+    "set_tools_increments_version_and_updates_snapshot"
+  ]
+}

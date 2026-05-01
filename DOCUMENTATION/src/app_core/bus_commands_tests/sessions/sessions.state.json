@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "test_create_session_publishes_event",
+    "test_delete_session_succeeds",
+    "test_list_sessions_publishes_event",
+    "test_load_session_publishes_history_loaded",
+    "test_save_message_publishes_event"
+  ]
+}

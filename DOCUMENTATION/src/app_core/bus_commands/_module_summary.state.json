@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-04-13T21:16:45.002591538+00:00",
+  "input_hashes": {
+    "src/app_core/bus_commands/tool_batch/ToolBatch.md": "749ce899fffeca6a02f83dbe62da671fd1952c3bcf8ea4ee61dbe5d81231dc13",
+    "src/app_core/bus_commands/tool_batch/progress_tool_batch.md": "1fea9500c19d924c5ea993fcc7d8cb9901f4dde69790bc0d4840b84cb22f28c4",
+    "src/app_core/bus_commands/tool_batch/session_resume_with_tool_batch_results.md": "f872e142335d3db1314133be214009fe30af6137729427d3cff4497bf6f95ff8"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "audit_log_path",
+    "run_and_persist_epistemic_lessons",
+    "synthesize_lessons_from_audit"
+  ]
+}

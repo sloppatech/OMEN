@@ -1,0 +1,10 @@
+target
+.omen/
+omen_viz.html
+vizvenv/
+pi-mono
+.claude
+.codex
+viz/tools/__pycache__
+.env
+repos

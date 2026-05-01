@@ -1,0 +1,5 @@
+{
+  "completed": [
+    "app_core_does_not_depend_on_app_rs_types"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "completed": [
+    "SelfModCleanupTool",
+    "description",
+    "execute",
+    "git_init_repo",
+    "git_worktrees_under_selfmod",
+    "name",
+    "permissive_security",
+    "schema",
+    "selfmod_cleanup_removes_selfmod_worktree"
+  ]
+}

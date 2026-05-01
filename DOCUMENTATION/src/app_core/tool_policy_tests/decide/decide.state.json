@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "base_security",
+    "execute_command_autoexec_when_confirmation_disabled_and_command_allowed",
+    "execute_command_autoexec_when_confirmation_required_and_session_allowed",
+    "execute_command_prompts_if_command_not_allowed",
+    "execute_command_prompts_when_confirmation_required_and_only_globally_allowed",
+    "non_command_tool_autoexec_when_session_allowed",
+    "non_command_tool_prompts_when_confirmation_required"
+  ]
+}

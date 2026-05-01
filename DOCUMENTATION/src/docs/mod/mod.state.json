@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "DocHit",
+    "DocScope",
+    "docs_search_can_filter_by_crate",
+    "ensure_schema",
+    "has_fts",
+    "list_ingested",
+    "open_global_db",
+    "open_project_db",
+    "open_sqlite",
+    "search",
+    "upsert_doc_item"
+  ]
+}

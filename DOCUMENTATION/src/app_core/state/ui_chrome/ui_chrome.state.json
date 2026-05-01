@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "PaneId",
+    "UiChromeState",
+    "default",
+    "from_config",
+    "set_focus",
+    "set_pane_visible",
+    "toggle_pane"
+  ]
+}

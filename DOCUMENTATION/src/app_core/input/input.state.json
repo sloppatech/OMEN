@@ -1,0 +1,29 @@
+{
+  "completed": [
+    "InputEditOp",
+    "OverlayAction",
+    "PickerNav",
+    "get_raw_pos_from_visual",
+    "get_visual_pos",
+    "handle_artifact_key",
+    "handle_health_overlay_input",
+    "handle_help_overlay_input",
+    "handle_mcp_servers_input",
+    "handle_model_change_input",
+    "handle_security_settings_input",
+    "handle_session_delete_confirm_input",
+    "handle_session_delete_input",
+    "handle_session_normal_input",
+    "handle_text_input_selection",
+    "handle_tool_confirm_input",
+    "key_event_text_fragment_for_paste",
+    "navigate_cursor",
+    "normalize_pasted_text",
+    "normalize_pasted_text_rewrites_windows_and_carriage_returns",
+    "paste_text_from_key_burst",
+    "paste_text_from_key_burst_detects_multiline_paste_sequences",
+    "paste_text_from_key_burst_does_not_swallow_short_manual_submit_sequences",
+    "update_picker_from_nav",
+    "update_picker_scroll"
+  ]
+}

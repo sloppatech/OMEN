@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-04-13T21:13:29.974828485+00:00",
+  "input_hashes": {
+    "src/agent/tools/registry/construction/build_tools.md": "e492861f7d12d4dda8c32cc54ba333b8b13521e174efadcc68cc4d53c4caa0b8",
+    "src/agent/tools/registry/construction/cached_descriptions.md": "d4f89d9d821eecbef759e7b1b7678b797bc1859d569ea6ef145a2eefa36715dd",
+    "src/agent/tools/registry/dispatch/call.md": "5b11dac61dd05af341580160919fbb99ff88e0239f4ffebf52828d39e4cfcdd4",
+    "src/agent/tools/registry/mcp/current_version.md": "bc7833509371a3f7af87fb34653e0e95f4abc2562a9ddec09eb667f83bdc202c",
+    "src/agent/tools/registry/mcp/descriptions.md": "9caeab6986930211e57a5d6e55e794657e196b368822f0dc6b5499728eceb7cc",
+    "src/agent/tools/registry/mcp/set_tools.md": "dd9bb64a2e22595a6ee51944d27dc7c2056653cc5b386318c1ed57192436c32e",
+    "src/agent/tools/registry/mod/ToolRegistry.md": "32178ed0879b1a06a63179b13ac769c9f136df993984d2c34c1cb3dba61ce3a0",
+    "src/agent/tools/registry/mod/call.md": "ccefd9c5bf232bf1d507fbfa8a5c44485f299a8cee2af36fe98f8bfcc8a8ba94",
+    "src/agent/tools/registry/mod/current_mcp_version.md": "41d6260d9bff624ec7c7edf5399bef184d5d1d1e81ada3200be4fb03d8812960",
+    "src/agent/tools/registry/mod/get_schemas.md": "28de5b708a2a45c1c444156e82c6d012f23daab61a0cb9f779922334baf36ac9",
+    "src/agent/tools/registry/mod/mcp_descriptions.md": "d0d2c30c68b2503e67c602305dbeb401d6eee1c2b394847fb1885df95576af87",
+    "src/agent/tools/registry/mod/new.md": "e6601426ab277756c7ae097b50fd279dda3388ff0967aefb5b220c92d48eff31",
+    "src/agent/tools/registry/mod/set_mcp_tools.md": "a66bb90cb3845ee94fab1b7c769b57e0b9f906dd311a419a4206dab2d0d3face",
+    "src/agent/tools/registry/schemas/get_schemas.md": "cd4d252841a2ff27a06a910f3db7d510dbc92984c951b99a8a1d6e1d84bbc9c3"
+  }
+}

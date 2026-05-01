@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "DomainError",
+    "HealthLogRepo",
+    "Indexer",
+    "LlmModelInfo",
+    "LlmProvider",
+    "StorageRepo",
+    "StreamEvent",
+    "chat_complete_with_sampling",
+    "fmt",
+    "from",
+    "sampling_temperature",
+    "set_sampling_temperature",
+    "supports_model_management"
+  ]
+}

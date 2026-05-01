@@ -1,0 +1,26 @@
+## evals_cognition_rs_ratchet
+
+**Syntax:**
+```rs
+fn evals_cognition_rs_ratchet()
+```
+
+**Description:**
+Performs a size ratchet check on `src/evals/cognition.rs` to ensure the module does not exceed the predefined threshold of 105 lines.
+
+**Example:**
+```rs
+evals_cognition_rs_ratchet();
+```
+
+<!-- OMEN:SEE_ALSO:BEGIN -->
+**See also:**
+- [check_loc](check_loc.md)
+- [ratchet_warn](ratchet_warn.md)
+- [phase5_designated_modules_stay_small](phase5_designated_modules_stay_small.md)
+- [app_core_modules_stay_bounded](app_core_modules_stay_bounded.md)
+- [agent_tool_modules_stay_bounded](agent_tool_modules_stay_bounded.md)
+- [app_rs_ratchet](app_rs_ratchet.md)
+- [app_draw_rs_ratchet](app_draw_rs_ratchet.md)
+- [app_input_handlers_rs_ratchet](app_input_handlers_rs_ratchet.md)
+<!-- OMEN:SEE_ALSO:END -->

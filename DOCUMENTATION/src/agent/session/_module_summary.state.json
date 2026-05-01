@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-04-13T21:08:39.054482802+00:00",
+  "input_hashes": {
+    "src/agent/session/compaction/build_paged_messages.md": "939171e82c2b38a421621f078344c3c1fd7ab2ae95bb008d855dc8e21632fe5f",
+    "src/agent/session/compaction/clamp_message_content.md": "2df6c73066fbe0514272bfab461264bc3c308b7498045be6d50882ecfb63bf1e",
+    "src/agent/session/compaction/estimate_message_tokens.md": "3ee0b7438590b691522c966a8faef4210f5e61030273e18e7c70fb7aa88d1aa0",
+    "src/agent/session/compaction/estimate_tokens.md": "8c6ee5c3ceb06dd3e09414e66bf9d0ac2ab19b0a4f403f5d41426a35f51197df",
+    "src/agent/session/compaction/estimated_context_fill_pct.md": "7aabbd9b45f41b33378f6f3a2c61fcd1661193ee6f4d9b31c06fa5c227a0ad62",
+    "src/agent/session/compaction/keep_recent_cut_index.md": "fdf7e2988f526f8a423fa3df22a20974ed9b73c5a1bf570c727fb31e53594626",
+    "src/agent/session/compaction/pressure_compact_history.md": "5f00bd52b8ab05b235b53203a2c6479c512489cb3c132eee9b3542c5fed644ce",
+    "src/agent/session/compaction/record_file_modified.md": "dd0c9f3dcf984724a841f8351d73c87b7ef75a33206a6b3ca8baea096f3c2178",
+    "src/agent/session/compaction/record_file_read.md": "90e8276e6cfe81e5ed4b0db67ed791110ea6474c4eb0c5e7496ae64c250e97a1",
+    "src/agent/session/compaction/render_context_boundary_block.md": "537dc50e9555be90c80f246b2b436b4458d7fd6a522f2d5c011ec73dcc47e858",
+    "src/agent/session/compaction/snapshot_and_reset_file_activity.md": "b2bd1552c9e2348d7bfd552a89b5a565cf5ce63258f939ac193d96ae4b1d118c",
+    "src/agent/session/compaction/strip_context_boundary.md": "7d81b548035bf44887c5c4e60a1b6c33fe32b73ca4f88986552da35ddf66e218",
+    "src/agent/session/compaction/update_context_summary.md": "07391d75c4f8f8bacd107886393b82375cd04a80aeb2b832f05f2ff54c17bab5"
+  }
+}

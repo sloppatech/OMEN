@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-04-13T21:14:21.930916869+00:00",
+  "input_hashes": {
+    "src/agent/tools/shell/execute_command/ShellTool.md": "76bda31204950932e13f8492061c774d3ebba0e7c3b4a87a66c94f4b24c9086d",
+    "src/agent/tools/shell/execute_command/description.md": "a1306fef83fceabc9e310cb97c6705f38dd66e3d743f5ce0d86ea7fb2b64440e",
+    "src/agent/tools/shell/execute_command/execute.md": "305d2c95c216f7c34a375d02f915c4128fb21c8ce5beb603154f180a28b4eb5d",
+    "src/agent/tools/shell/execute_command/name.md": "d8ca568904f62862e18ea67ba181ad38bbc673696ac3a56c9a07dc25b40b33a4",
+    "src/agent/tools/shell/execute_command/schema.md": "71dd0bf196cac2558fea3f64d6eacdfef0a3bbfe00bd2e1a5cd343da73bf94c1"
+  }
+}

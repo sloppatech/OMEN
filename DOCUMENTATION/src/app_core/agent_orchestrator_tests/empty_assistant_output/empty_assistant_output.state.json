@@ -1,0 +1,31 @@
+{
+  "completed": [
+    "EmptyMode",
+    "MockIndexer",
+    "MockLlmEmptyAssistant",
+    "MockStorage",
+    "chat_complete",
+    "chat_complete_stream",
+    "create_session",
+    "delete_session",
+    "embeddings",
+    "empty_done_completion_falls_back_to_visible_assistant_message",
+    "empty_stop_completion_falls_back_to_visible_assistant_message",
+    "generate_repo_map",
+    "index_codebase",
+    "is_indexed",
+    "list_model_inventory",
+    "list_models",
+    "list_sessions",
+    "load_model",
+    "load_session_history",
+    "load_session_summary",
+    "make_session",
+    "rename_session",
+    "save_message",
+    "save_session_summary",
+    "search_codebase",
+    "search_symbol",
+    "unload_model"
+  ]
+}

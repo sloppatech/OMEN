@@ -1,0 +1,24 @@
+{
+  "completed": [
+    "MockLlm",
+    "chat_complete",
+    "chat_complete_stream",
+    "chat_complete_with_sampling",
+    "embeddings",
+    "list_model_inventory",
+    "list_models",
+    "load_model",
+    "make_session",
+    "moa_defaults_to_first_passing_selection",
+    "moa_filters_to_selfmod_schema_and_selects_smallest_valid_candidate",
+    "moa_rejects_multi_tool_responses_and_retains_calls",
+    "new",
+    "read_file_call",
+    "read_file_schema",
+    "response_with_tool_calls",
+    "sampling_temperature",
+    "selfmod_call",
+    "selfmod_schema",
+    "unload_model"
+  ]
+}

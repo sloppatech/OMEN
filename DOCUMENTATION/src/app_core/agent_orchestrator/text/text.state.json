@@ -1,0 +1,8 @@
+{
+  "completed": [
+    "empty_assistant_fallback_text",
+    "extract_last_think_block",
+    "finalize_assistant_text",
+    "strip_think_tags"
+  ]
+}

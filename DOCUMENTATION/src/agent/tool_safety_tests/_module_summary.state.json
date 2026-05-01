@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-04-13T21:09:38.385806970+00:00",
+  "input_hashes": {
+    "src/agent/tool_safety_tests/injection/scan_for_injection_detects_common_patterns_case_insensitive.md": "2e2b6a899a06a5585f23536083100a7e248b8dde5bdacd30ab799831d1d74067",
+    "src/agent/tool_safety_tests/injection/scan_for_injection_returns_none_for_benign_text.md": "870234d5bdbb5acecd1508cbf922ce17d604cfdd1405c648a3a765e4e4a3ee51"
+  }
+}

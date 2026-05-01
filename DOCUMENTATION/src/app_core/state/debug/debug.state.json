@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "DebugState",
+    "append",
+    "cap_output",
+    "default",
+    "disable_autoscroll",
+    "disabling_autoscroll_normalizes_sentinel_before_manual_scroll",
+    "enable_autoscroll",
+    "new",
+    "reset",
+    "reset_clears_output_and_restores_safe_scroll_defaults",
+    "scroll_down",
+    "scroll_up"
+  ]
+}

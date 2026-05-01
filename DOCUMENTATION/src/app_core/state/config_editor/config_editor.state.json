@@ -1,0 +1,14 @@
+{
+  "completed": [
+    "ConfigEditorState",
+    "ConfigFieldId",
+    "ConfigFocus",
+    "ConfigItem",
+    "ConfigItemKind",
+    "ConfigPicker",
+    "default",
+    "new",
+    "reset",
+    "reset_with_baseline"
+  ]
+}

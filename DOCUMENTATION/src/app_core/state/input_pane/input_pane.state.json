@@ -1,0 +1,31 @@
+{
+  "completed": [
+    "HistoryRenderMessage",
+    "InputPaneState",
+    "char_to_byte",
+    "clamp_cursor",
+    "clear_input",
+    "default",
+    "delete_at_cursor",
+    "delete_before_cursor",
+    "ensure_history_cache",
+    "get_history_text",
+    "history_content",
+    "history_label",
+    "history_render_messages",
+    "insert_at_cursor",
+    "insert_str_at_cursor",
+    "invalidate_history_cache",
+    "move_cursor_left",
+    "move_cursor_line_end",
+    "move_cursor_line_start",
+    "move_cursor_right",
+    "move_cursor_to_end",
+    "move_cursor_to_start",
+    "new",
+    "pop_input",
+    "push_input",
+    "set_input",
+    "strip_legacy_injected_user_context"
+  ]
+}

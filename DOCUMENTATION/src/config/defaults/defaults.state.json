@@ -1,0 +1,14 @@
+{
+  "completed": [
+    "default_context_keep_last_messages",
+    "default_context_length",
+    "default_context_safety_margin",
+    "default_context_summarize",
+    "default_embed_context_length",
+    "default_keep_recent_tokens",
+    "default_kv_cache_offload",
+    "default_log_level",
+    "default_max_steps",
+    "default_min_upsert_length"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "ArtifactKind",
+    "ArtifactPriority",
+    "CompressionMode",
+    "ContextArtifact",
+    "estimate_tokens",
+    "fmt",
+    "fmt_2",
+    "hash_content",
+    "new",
+    "with_basis",
+    "with_delta_from",
+    "with_provenance"
+  ]
+}

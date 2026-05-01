@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-04-13T21:23:05.908676059+00:00",
+  "input_hashes": {
+    "src/llm/openai_compat_tests/base_url/base_url_adds_scheme_and_port_for_bare_host.md": "272e35d6bc2540b45be992f2bdafc8bcc8af7f4cb60ab0228117fa0a1ee93561",
+    "src/llm/openai_compat_tests/base_url/base_url_preserves_bracketed_ipv6_with_port_without_scheme.md": "2c07ffbf34149f7eeb1ccddbbec03bf853eacf3e7655a45c09b6ad3ad84fad81",
+    "src/llm/openai_compat_tests/base_url/base_url_preserves_full_url.md": "227663e1c2386fcbaa2a37bdac0ad1d223dfe984b568dab236e25d0dee480f8c",
+    "src/llm/openai_compat_tests/base_url/base_url_preserves_host_port_without_scheme.md": "5295175adff79050c0a9bdd74e3355964fb0495b8958e72208244bf9c4201011",
+    "src/llm/openai_compat_tests/base_url/cfg.md": "416a6c2e54b70bb5c01aa411afe83556b0634f084d20a9fafe06fa327116b3af"
+  }
+}

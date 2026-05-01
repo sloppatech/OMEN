@@ -1,0 +1,18 @@
+{
+  "completed": [
+    "build_paged_messages",
+    "clamp_message_content",
+    "estimate_message_tokens",
+    "estimate_tokens",
+    "estimated_context_fill_pct",
+    "keep_recent_cut_index",
+    "pressure_compact_history",
+    "record_file_modified",
+    "record_file_read",
+    "render_context_boundary_block",
+    "snapshot_and_reset_file_activity",
+    "strip_context_boundary",
+    "update_context_summary",
+    "write_warn"
+  ]
+}

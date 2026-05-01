@@ -1,0 +1,13 @@
+{
+  "completed": [
+    "ConfigDetailDrawState",
+    "ConfigEditorDrawState",
+    "ConfigListDrawState",
+    "config_field_help",
+    "config_is_multiline",
+    "draw_config_buttons",
+    "draw_config_detail",
+    "draw_config_editor",
+    "draw_config_list"
+  ]
+}

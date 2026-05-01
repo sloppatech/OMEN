@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "AuditLogLine",
+    "AuditLogLineRaw",
+    "FsHealthLogRepo",
+    "tail_audit_log",
+    "tail_audit_log_stringifies_structured_entries"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-04-13T21:19:22.951449476+00:00",
+  "input_hashes": {
+    "src/app_core/tool_policy_tests/decide/base_security.md": "ae7b21baf303ae9b827bbb0ab0efda439fb564f8f6121930089a806e9337ebeb",
+    "src/app_core/tool_policy_tests/decide/execute_command_autoexec_when_confirmation_disabled_and_command_allowed.md": "1159c959d2c6de05989f757cf99707fe6d13fe9aea3809328c5572ec66741f1c",
+    "src/app_core/tool_policy_tests/decide/execute_command_autoexec_when_confirmation_required_and_session_allowed.md": "b29b74a20e21d924b44d87b13a6f92f5a94a6ee4ecad8cbcf76608446f4f1f4f",
+    "src/app_core/tool_policy_tests/decide/execute_command_prompts_if_command_not_allowed.md": "7d0344f1d77eacb394911aa95244d8122825afca543da9060f3ec3b0f8f173d0",
+    "src/app_core/tool_policy_tests/decide/execute_command_prompts_when_confirmation_required_and_only_globally_allowed.md": "9c3bce50ec08ead0eb5427503da41da2a128a39184200acfec9ad45b6d7b3d63",
+    "src/app_core/tool_policy_tests/decide/non_command_tool_autoexec_when_session_allowed.md": "377373179867b44eb0e55484cad0d758af2f90490dd4ba3ca9d27990e5a0b0e2",
+    "src/app_core/tool_policy_tests/decide/non_command_tool_prompts_when_confirmation_required.md": "378a1c8b01902037c7e8c7c125a10f202ffc131bbea5ca0ae4c259e7a25ed7f4"
+  }
+}

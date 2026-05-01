@@ -1,0 +1,18 @@
+{
+  "completed": [
+    "CompressedShellOutput",
+    "build_summary",
+    "causal_context",
+    "compress_shell_output",
+    "dedup_preserve_order",
+    "error_lines_surfaced",
+    "exit_code_preserved",
+    "hashes_differ_for_summary_vs_raw",
+    "is_error_line",
+    "looks_like_path_listing",
+    "path_listings_collapsed",
+    "raw_output_retained",
+    "summarize_stream",
+    "to_artifact"
+  ]
+}

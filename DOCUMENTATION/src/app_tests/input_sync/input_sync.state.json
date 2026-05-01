@@ -1,0 +1,8 @@
+{
+  "completed": [
+    "archon_catch_up_that_matches_local_input_is_ignored",
+    "newer_archon_input_replaces_an_older_local_snapshot",
+    "session_change_forces_archon_input_adoption",
+    "stale_archon_input_does_not_clobber_local_edit"
+  ]
+}

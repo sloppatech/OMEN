@@ -1,0 +1,20 @@
+{
+  "completed": [
+    "BuiltStructuredContext",
+    "ScpPlanItem",
+    "ScpSupplementBlock",
+    "build_structured_context_for_query",
+    "choose_max_file_chars",
+    "codebase_search_path_parsing_extracts_unique_paths",
+    "context_pipeline_injects_scp_when_enabled_and_graph_has_hits",
+    "estimate_tokens_from_chars",
+    "max_file_chars_budgeting_is_deterministic",
+    "maybe_inject_structured_context",
+    "parse_codebase_search_paths",
+    "parse_representation",
+    "parse_scp_hash",
+    "permissive_security",
+    "persist_session_last_scp",
+    "sanitize_for_filename"
+  ]
+}

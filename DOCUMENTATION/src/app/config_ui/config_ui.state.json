@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "begin_edit",
+    "close_config_view",
+    "commit_edit",
+    "config_is_multiline",
+    "cycle_llm_provider",
+    "handle_config_input",
+    "list_theme_names",
+    "open_config_view",
+    "open_picker",
+    "recompute_restart_required",
+    "toggle_bool_field"
+  ]
+}

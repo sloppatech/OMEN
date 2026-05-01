@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "make_session_with_plan",
+    "messages_for_llm_does_not_duplicate_visible_role_prefixes",
+    "messages_for_llm_includes_shell_summary_artifacts_in_debug_profile",
+    "messages_for_llm_orders_router_plan_and_hidden_context_before_user",
+    "messages_for_llm_preserves_conversation_chronology_after_first_turn",
+    "messages_for_llm_repeats_critical_artifacts_but_dedups_seen_context",
+    "messages_for_llm_selects_patch_generation_profile_for_edit_requests"
+  ]
+}

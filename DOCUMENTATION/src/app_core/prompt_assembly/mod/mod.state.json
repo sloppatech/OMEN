@@ -1,0 +1,23 @@
+{
+  "completed": [
+    "AssemblyArtifactSnapshot",
+    "AssemblyPlanSnapshot",
+    "DroppedAssemblyArtifactSnapshot",
+    "PromptAssemblySessionState",
+    "SeenFileBasis",
+    "artifact_snapshot_from_artifact",
+    "ensure_prefixed",
+    "is_managed_system_content",
+    "is_managed_system_message",
+    "last_assembly_snapshot",
+    "last_seen_file_basis",
+    "record_last_assembly",
+    "record_seen_file_basis",
+    "records_and_reads_last_assembly_snapshot",
+    "records_and_reads_seen_file_basis",
+    "render_artifact_content",
+    "render_artifact_message",
+    "session_state",
+    "snapshot_from_plan"
+  ]
+}

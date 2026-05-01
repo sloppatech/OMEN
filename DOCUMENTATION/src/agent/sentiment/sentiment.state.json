@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "SentimentScore",
+    "SentimentScorer",
+    "build_boosters",
+    "build_lexicon",
+    "new",
+    "score",
+    "test_critical",
+    "test_negation",
+    "test_neutral",
+    "test_strongly_positive",
+    "tokenize"
+  ]
+}

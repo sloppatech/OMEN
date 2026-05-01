@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "append_debug_log",
+    "collect_input_key_burst",
+    "default_document_module_snippet",
+    "default_selfmod_workflow_snippet",
+    "default_system_prompt",
+    "init_sqlite_storage",
+    "main",
+    "process_terminal_event",
+    "seed_config_if_missing",
+    "seed_snippets_if_missing",
+    "seed_system_prompt_if_missing",
+    "seed_themes_if_missing"
+  ]
+}

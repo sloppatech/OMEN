@@ -1,0 +1,6 @@
+{
+  "completed": [
+    "context_explain_includes_latest_prompt_assembly_snapshot",
+    "context_explain_prefers_session_pointer_when_present"
+  ]
+}

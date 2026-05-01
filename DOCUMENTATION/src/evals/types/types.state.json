@@ -1,0 +1,22 @@
+{
+  "completed": [
+    "CognitionLesson",
+    "EvalAnalysis",
+    "EvalComputation",
+    "EvalHistoryPoint",
+    "EvalResult",
+    "EvalSearchSummary",
+    "EvalSearchTrialSummary",
+    "EvalSuiteMemberRunSummary",
+    "EvalSuiteSearchSummary",
+    "EvalSuiteSearchTrialSummary",
+    "EvalSuiteSummary",
+    "EvalTrend",
+    "EvalTrendStatus",
+    "LatestEvalPointer",
+    "RunEvalOptions",
+    "RunSuiteOptions",
+    "as_str",
+    "default_gating_true"
+  ]
+}

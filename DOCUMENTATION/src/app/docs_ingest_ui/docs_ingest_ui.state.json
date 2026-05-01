@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "DocsDirEntry",
+    "DocsIngestField",
+    "DocsIngestPickerState",
+    "clamp_docs_ingest_picker_scroll",
+    "draw_docs_ingest_overlay",
+    "handle_docs_ingest_input",
+    "open_docs_ingest_overlay",
+    "refresh_docs_ingest_picker"
+  ]
+}

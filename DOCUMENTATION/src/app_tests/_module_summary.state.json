@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-04-13T21:19:32.628177144+00:00",
+  "input_hashes": {
+    "src/app_tests/menu_toggle_invariant/exp001_menu_toggle_eval_nonblocking.md": "9614e5e085d9832529882d7ed02787435be7f36049f5317b576a5ffecb3df159",
+    "src/app_tests/menu_toggle_invariant/security_menu_labels_reflect_security_config_on_update_menu_state.md": "6bd5b709faffa91c029f945a6b040d2090c1d183ac4dab0b86f0e8cca75a8779",
+    "src/app_tests/model_selection/decide_model_selection_loads_direct_when_none_loaded.md": "059f80a3d4523062fdb04c0e9c71645794c53fc5e42b880e7154d61589584d0f",
+    "src/app_tests/model_selection/decide_model_selection_prefers_activating_already_loaded_target.md": "6ec18202a2129d3791290f41c56b8fbd9e42b644bd82a6776acf4c8bb40ecca8",
+    "src/app_tests/model_selection/decide_model_selection_prompts_when_another_model_is_loaded.md": "6a91e779d9019df56ac8c90b600b3f822b05939ac73bbfb82ef08d71ba805fb1"
+  }
+}

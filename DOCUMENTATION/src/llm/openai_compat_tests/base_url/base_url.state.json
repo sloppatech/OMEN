@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "base_url_adds_scheme_and_port_for_bare_host",
+    "base_url_preserves_bracketed_ipv6_with_port_without_scheme",
+    "base_url_preserves_full_url",
+    "base_url_preserves_host_port_without_scheme",
+    "cfg"
+  ]
+}

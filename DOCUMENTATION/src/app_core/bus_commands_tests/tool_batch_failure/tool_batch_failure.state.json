@@ -1,0 +1,6 @@
+{
+  "completed": [
+    "tool_batch_persists_failed_tool_output_and_resumes",
+    "wait_for_event"
+  ]
+}

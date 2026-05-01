@@ -1,0 +1,30 @@
+{
+  "completed": [
+    "DocsIngestProgressMsg",
+    "IngestCorpus",
+    "IngestDirectoryOptions",
+    "IngestFormat",
+    "IngestReport",
+    "IngestScope",
+    "as_label",
+    "chunk_chars",
+    "chunking_is_deterministic",
+    "decode_basic_html_entities",
+    "default_krate",
+    "default_should_ingest_ext",
+    "extract_html_title",
+    "from_str",
+    "from_str_2",
+    "from_str_3",
+    "html_to_text",
+    "html_to_text_strips_tags_and_keeps_content",
+    "ingest_directory",
+    "is_module_summary_path",
+    "markdown_or_text_to_text",
+    "module_summary_corpus_filters_to_summary_files",
+    "normalize_text",
+    "select_format",
+    "should_ingest_path",
+    "stable_docs_payload_id"
+  ]
+}

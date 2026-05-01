@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "apply_config_overrides",
+    "parse_variants_file",
+    "run_suite_search",
+    "run_variant_search",
+    "set_json_dot_path"
+  ]
+}

@@ -1,0 +1,49 @@
+04/05/2026
+
+>PANDORA: Pixel-wise Attention Dissolution and Latent Guidance for Zero-Shot Object Removal
+https://vdkhoi20.github.io/PANDORA
+
+>A Benchmarking Methodology to Assess Open-Source Video Large Language Models in Automatic Captioning of News Videos
+https://arxiv.org/abs/2603.27662
+
+>Gated Condition Injection without Multimodal Attention: Towards Controllable Linear-Attention Transformers
+https://arxiv.org/abs/2603.27666
+
+>NeedleDB: Generative-AI Based System for Accurate and Efficient Image Retrieval using Complex Natural Language Queries
+https://arxiv.org/abs/2603.27464
+
+>Domain-Invariant Prompt Learning for Vision-Language Models
+https://arxiv.org/abs/2603.28555
+
+>MolmoPoint: Better Pointing for VLMs with Grounding Tokens
+https://arxiv.org/abs/2603.28069
+
+>AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models
+https://arxiv.org/abs/2603.29410
+
+>LivingWorld: Interactive 4D World Generation with Environmental Dynamics
+https://arxiv.org/abs/2604.01641
+
+>Efficient Inference of Large Vision Language Models
+https://arxiv.org/abs/2603.27960
+
+>Wan-R1: Verifiable-Reinforcement Learning for Video Reasoning
+https://arxiv.org/abs/2603.27866
+
+>A Robust Low-Rank Prior Model for Structured Cartoon-Texture Image Decomposition with Heavy-Tailed Noise
+https://arxiv.org/abs/2603.27579
+
+>CDH-Bench: Commonsense-Driven Hallucination Benchmark for Evaluating Visual Fidelity in Vision-Language Models
+https://arxiv.org/abs/2603.27982
+
+>Rényi Entropy: New Token Pruning Metric for Vision Transformers
+https://arxiv.org/abs/2603.27900
+
+>HSFM: Hard-Set-Guided Feature-Space Meta-Learning for Robust Classification under Spurious Correlations
+https://arxiv.org/abs/2603.29313
+
+>LVRPO: Language-Visual Alignment with GRPO for Multimodal Understanding and Generation
+https://arxiv.org/abs/2603.27693
+
+>Jagle: Building a Large-Scale Japanese Multimodal Post-Training Dataset for Vision-Language Models
+https://arxiv.org/abs/2604.02048

@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "copy_focused_content",
+    "handle_artifact_input",
+    "handle_chat_history_input",
+    "handle_key",
+    "handle_paste",
+    "handle_raw_output_input",
+    "handle_security_input",
+    "handle_sessions_input",
+    "handle_tree_input",
+    "next_pane",
+    "pane_down",
+    "pane_up",
+    "prev_pane"
+  ]
+}

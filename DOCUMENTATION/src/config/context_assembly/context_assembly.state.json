@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "ContextAssemblyConfig",
+    "ContextAssemblyProfileConfig",
+    "ContextAssemblyProfileKind",
+    "ContextAssemblyProfilesConfig",
+    "as_str",
+    "default",
+    "default_2",
+    "default_3",
+    "fmt",
+    "for_kind",
+    "for_kind_2"
+  ]
+}

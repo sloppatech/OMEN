@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "StackChoice",
+    "StackSelectionEngine",
+    "StackSelectionPresenter",
+    "present",
+    "select_stacks"
+  ]
+}

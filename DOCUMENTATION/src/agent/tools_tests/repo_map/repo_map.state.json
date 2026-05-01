@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "repo_map_annotation_inserts_module_summary_once_per_directory",
+    "repo_map_loads_module_summary_index_from_documentation",
+    "unique_temp_dir"
+  ]
+}

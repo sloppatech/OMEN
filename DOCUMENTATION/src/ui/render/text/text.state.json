@@ -1,0 +1,19 @@
+{
+  "completed": [
+    "WrappedInputLine",
+    "append_fragment",
+    "calculate_input_height",
+    "flush_word",
+    "get_input_raw_pos_from_visual",
+    "get_input_visual_pos",
+    "get_visual_pos",
+    "get_word_wrap_visual_pos",
+    "input_height_uses_actual_wrapped_line_count",
+    "preserves_space_that_forces_input_wrap",
+    "visual_and_raw_positions_round_trip_across_wrapped_space",
+    "wrap_input_lines",
+    "wrap_text",
+    "wrap_words",
+    "wrapped_input_lines"
+  ]
+}

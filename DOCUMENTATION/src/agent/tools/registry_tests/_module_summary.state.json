@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-04-13T21:13:39.190034463+00:00",
+  "input_hashes": {
+    "src/agent/tools/registry_tests/mcp/DummyTool.md": "21629ed50db1245e817432dbc4eab6ec7327748cb4d2b20b699b8f6f324ba541",
+    "src/agent/tools/registry_tests/mcp/description.md": "f6c26a81d2d2b8446f9df5776401f3146474e5d83f32573e1719598829e6e211",
+    "src/agent/tools/registry_tests/mcp/execute.md": "455be2ec82ceb565509d247b0ee550f356bc0f991b451d240373ecb578d53715",
+    "src/agent/tools/registry_tests/mcp/mcp_tools_are_callable_via_registry_call.md": "80a754b580f8b8f31f0082fcc429f40260bf7059a7c1a64d08b08b1e04163356",
+    "src/agent/tools/registry_tests/mcp/mcp_tools_are_included_in_get_schemas.md": "ebb1adb2639d8e516b5e5b1f4161efe67d41a0a28e25a517eea2cdcfdfe836d0",
+    "src/agent/tools/registry_tests/mcp/name.md": "cd348e023d01d56b8050dde49952ba96181f32447d3fc0d9f3ffd35f6e58915d",
+    "src/agent/tools/registry_tests/mcp/schema.md": "b74ab2708fbc26c13544354e96b5d2614035e734a9c867b991337a8f7eeaff38",
+    "src/agent/tools/registry_tests/mcp/unknown_tool_returns_unknown_message.md": "54d0973395215b403f3182b1ed60dc41b6226a57a60b2aebba7b91dd5b0ea481",
+    "src/agent/tools/registry_tests/plugins/loads_script_tools_from_yaml_manifests.md": "88302ce0a421c0cf8e66f76972068331f33d1cca811b00e05554fd69d2e30078"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "completed": [
+    "handle_create_session",
+    "handle_delete_session",
+    "handle_list_sessions",
+    "handle_load_session",
+    "handle_rename_session",
+    "handle_save_message"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "completed": [
+    "GraphIndexTool",
+    "description",
+    "execute",
+    "name",
+    "resolve_rust_mod",
+    "rust_mod_targets",
+    "rust_test_tags",
+    "rust_test_tags_detects_test_and_tokio_test",
+    "schema"
+  ]
+}

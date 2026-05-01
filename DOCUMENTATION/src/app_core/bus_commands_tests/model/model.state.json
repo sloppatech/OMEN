@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "test_load_model_dedupes_concurrent_requests",
+    "test_load_model_is_idempotent_when_already_loaded",
+    "test_load_model_publishes_event",
+    "test_load_model_warns_when_inventory_does_not_show_loaded",
+    "test_unload_model_publishes_event"
+  ]
+}

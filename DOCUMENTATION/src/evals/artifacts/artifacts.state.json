@@ -1,0 +1,23 @@
+{
+  "completed": [
+    "append_audit_line",
+    "cognition_lessons_path",
+    "eval_index_path",
+    "evals_root_dir",
+    "load_analysis_from_pointer",
+    "load_cognition_lessons_sync",
+    "load_latest_pointer",
+    "load_result_from_pointer",
+    "make_run_id",
+    "path_relative_to_repo_root",
+    "repo_root_dir",
+    "resolve_pointer_path",
+    "run_dir",
+    "search_run_dir",
+    "suite_root_dir",
+    "suite_run_dir",
+    "suite_search_run_dir",
+    "try_git_revision",
+    "write_json"
+  ]
+}

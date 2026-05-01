@@ -1,0 +1,12 @@
+Websites used:
+
+https://arxiv.org/abs/2601.05693
+
+# Qwen function calling
+https://qwen.readthedocs.io/en/latest/framework/function_call.html
+
+# Mistral function calling
+https://docs.mistral.ai/studio-api/agents/agent-tools/function-calling
+
+# Meta structured prompting
+https://venturebeat.com/orchestration/metas-new-structured-prompting-technique-makes-llms-significantly-better-at

@@ -1,0 +1,28 @@
+{
+  "completed": [
+    "MockIndexer",
+    "MockLlm",
+    "MockStorage",
+    "chat_complete",
+    "chat_complete_stream",
+    "create_session",
+    "delete_session",
+    "embeddings",
+    "emits_tool_calls_proposed_when_llm_stops_for_tool_calls",
+    "generate_repo_map",
+    "index_codebase",
+    "is_indexed",
+    "list_model_inventory",
+    "list_models",
+    "list_sessions",
+    "load_model",
+    "load_session_history",
+    "load_session_summary",
+    "rename_session",
+    "save_message",
+    "save_session_summary",
+    "search_codebase",
+    "search_symbol",
+    "unload_model"
+  ]
+}

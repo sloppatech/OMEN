@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "ChatRequest",
+    "EmbeddingData",
+    "EmbeddingsRequest",
+    "EmbeddingsResponse",
+    "LoadedInstance",
+    "Model",
+    "ModelList",
+    "StreamChoice",
+    "StreamChunk",
+    "StreamDelta",
+    "StreamFunction",
+    "StreamToolCall"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "SessionInfo",
+    "SessionListState",
+    "clamp_cursor",
+    "close_dialog",
+    "default",
+    "mark_all",
+    "move_down",
+    "move_up",
+    "new",
+    "refresh_marked",
+    "toggle_mark",
+    "unmark_all"
+  ]
+}

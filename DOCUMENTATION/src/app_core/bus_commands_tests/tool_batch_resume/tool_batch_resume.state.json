@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "tool_batch_autoexec_resumes_once_with_batched_results",
+    "tool_batch_deny_resumes_with_cancelled_exchange",
+    "wait_for_event"
+  ]
+}

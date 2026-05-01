@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-04-13T21:15:43.247627040+00:00",
+  "input_hashes": {
+    "src/agent/tools_tests/ast_nit/ast_nit_serialize_can_scope_to_symbol.md": "0400228d55b5adf18c442e16aaf142c7354564bc7b7f1cf98fc06cc3f0914c81",
+    "src/agent/tools_tests/ast_nit/permissive_security.md": "49422daf52fbfc305fbc8b9043957f9fa24e1f2ab07ef30bbf4e7ded880f5236",
+    "src/agent/tools_tests/context_explain/context_explain_prefers_session_pointer_when_present.md": "66466428add580f48d922a855d6d8fa493c9572011749a7f75229d2cadcf8fe0",
+    "src/agent/tools_tests/document_codebase/document_codebase_renders_module_components_with_relative_links.md": "ee3fcd572824b7f9266b286ebed978b064335056aed0cdd7fa333bbc51973fe2",
+    "src/agent/tools_tests/document_codebase/document_codebase_summary_extract_prefers_description_section.md": "975ef2a9225f4fb984c6fa2b0d09a96e22860b91a17766230f8a5268e3358e58",
+    "src/agent/tools_tests/document_codebase/document_codebase_summary_extracts_rust_dependencies.md": "2275b86378596d2c52aca2ba3465cf4f5365b249fc52c9358e56255c9da0e02d",
+    "src/agent/tools_tests/document_codebase/document_codebase_user_msg_includes_ast_when_requested.md": "f009adef44775855fb40d1c13d0d66a9642b6e17553001e9c2e2e063d95ce360",
+    "src/agent/tools_tests/graph_index/graph_index_indexes_rust_files_into_sqlite_graphstore.md": "f023fe9802cd63d8b90aab09648e01d8fe8c2116eb59bf9453755576d4e3bb66",
+    "src/agent/tools_tests/graph_index/permissive_security.md": "6b38d919cf0ef18ff9c2aeb410e4c4d4dc9f946d3550a5db08e2108ee0819509",
+    "src/agent/tools_tests/repo_map/repo_map_annotation_inserts_module_summary_once_per_directory.md": "43fecf8a86b0e2b36999b0af9b709b2efad4b1bb48fa6e1380250df556211754",
+    "src/agent/tools_tests/repo_map/repo_map_loads_module_summary_index_from_documentation.md": "39b9c2cb50058b52403018328c7bb26a88065e2b9abd2ed59b4fe769df1f15e6",
+    "src/agent/tools_tests/repo_map/unique_temp_dir.md": "0b3e5afdcc4ccb78a6fbf5e60a58b56364956971c0648a2eb9f2935d5f11128f",
+    "src/agent/tools_tests/scp/permissive_security.md": "1168fc82bf77f367babbcbde7525a6fe00980049839dd21f15fa6b2b0724f58a",
+    "src/agent/tools_tests/scp/scp_build_is_deterministic_over_file_order_and_paths.md": "7948592f98da1f0339fe40ae3ffb6d1ca5b6c245065b2030850020404d5195f7",
+    "src/agent/tools_tests/scp_inventory/context_explain_prefers_db_last_scp_when_present.md": "d808f82e111272fd3ec78e86a2b0775ea50fb0a37a3366e83d4b9f78466ff826",
+    "src/agent/tools_tests/scp_inventory/permissive_security.md": "0072c6d79072f962064b3117857368b3eed9f2d255fd45fd53517804d59ff6af",
+    "src/agent/tools_tests/scp_inventory/scp_list_prefers_db_inventory_when_present.md": "a474ce06527f1eeeb897e83ae7df90112c9c1d7f57c032ede5933ef77ecf4b19",
+    "src/agent/tools_tests/see_also/see_also_block_is_marker_delimited.md": "6b38b1ed596bc9b8316ff39db42facf42cfd27d640b26df7888b88683f6dc143",
+    "src/agent/tools_tests/see_also/see_also_upsert_replaces_existing_block.md": "0272ceeb2db6402d8486f091abe7060a0bffe2cc504d9444ba7d01e071c65c73"
+  }
+}

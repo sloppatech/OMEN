@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "extract_diagnostics_surfaces_failed_cargo_tests",
+    "git_init_repo",
+    "hash",
+    "insert_plan",
+    "permissive_security",
+    "selfmod_apply_git_worktree_applies_on_success_and_cleans_up",
+    "selfmod_apply_git_worktree_keeps_worktree_on_failure_and_does_not_modify_main_repo",
+    "selfmod_apply_marks_applied_on_success",
+    "selfmod_apply_refuses_when_stale",
+    "selfmod_apply_rolls_back_on_failed_validation",
+    "tmp_sqlite_config"
+  ]
+}

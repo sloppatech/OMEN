@@ -1,0 +1,5 @@
+{
+  "completed": [
+    "tool_call_emits_started_and_failed_exactly_once_on_error"
+  ]
+}

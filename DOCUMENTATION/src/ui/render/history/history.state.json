@@ -1,0 +1,23 @@
+{
+  "completed": [
+    "HistoryLayoutEntry",
+    "build_history_layout",
+    "chat_uses_distinct_fallback_backgrounds_when_theme_omits_them",
+    "content_raw_start",
+    "derived_message_bg",
+    "draw_history",
+    "fill_rect",
+    "get_history_raw_pos_from_visual",
+    "get_history_visual_pos",
+    "header_len",
+    "history_body_width",
+    "history_visual_mapping_offsets_into_padded_block",
+    "history_visual_mapping_round_trips_spacer_rows",
+    "make_message",
+    "message_bg",
+    "render_message_text",
+    "role_style",
+    "shift_channel",
+    "total_visual_lines"
+  ]
+}

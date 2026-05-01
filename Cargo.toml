@@ -1,0 +1,43 @@
+[package]
+name = "omen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ratatui = "0.26.0"
+crossterm = "0.27.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+tokio = { version = "1.36", features = ["full"] }
+reqwest = { version = "0.11", features = ["json", "stream"] }
+anyhow = "1.0"
+futures = "0.3"
+async-trait = "0.1"
+ropey = "1.6"
+portable-pty = "0.8"
+vte = "0.11"
+parking_lot = "0.12"
+unicode-width = "0.1"
+unicode-segmentation = "1"
+arboard = "3.3"
+pulldown-cmark = "0.10"
+html2text = "0.12"
+uuid = { version = "1.7", features = ["v4", "v5"] }
+toml = "0.8"
+rusqlite = { version = "0.31", features = ["bundled", "chrono"] }
+chrono = { version = "0.4", features = ["serde"] }
+tokio-postgres = { version = "0.7", features = ["with-chrono-0_4", "with-uuid-1", "with-serde_json-1"] }
+rustdoc-types = "0.31"
+sha2 = "0.10"
+tree-sitter = "0.22"
+tree-sitter-rust = "0.21"
+ignore = "0.4"
+regex = "1"
+tiktoken-rs = "0.5"
+rust-mcp-sdk = { version = "0.9", default-features = false, features = ["client", "stdio"] }
+
+[[bin]]
+name = "omen"
+path = "src/main.rs"

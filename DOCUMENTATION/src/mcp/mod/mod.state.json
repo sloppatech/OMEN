@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "MCPClientManager",
+    "McpServerState",
+    "McpServerStatus",
+    "connect_server",
+    "disconnect_server",
+    "get_all_server_states",
+    "get_mcp_tools",
+    "get_server_status",
+    "get_ui_states_sync",
+    "load_from_config",
+    "new",
+    "refresh_registry",
+    "set_registry"
+  ]
+}

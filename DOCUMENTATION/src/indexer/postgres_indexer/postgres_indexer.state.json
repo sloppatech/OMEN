@@ -1,0 +1,13 @@
+{
+  "completed": [
+    "PostgresIndexer",
+    "client",
+    "connect",
+    "generate_repo_map",
+    "index_codebase",
+    "is_indexed",
+    "scan_files",
+    "search_codebase",
+    "search_symbol"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "apply_unified_diff_tolerates_offset",
+    "apply_unified_diff_tolerates_whitespace_in_context_and_deletions",
+    "permissive_security",
+    "selfmod_plan_accepts_unified_diff_instead_of_full_content",
+    "selfmod_plan_allows_new_file_under_missing_parent",
+    "selfmod_plan_creates_plan_record",
+    "selfmod_plan_errors_if_unified_diff_invalid_even_if_new_content_present",
+    "selfmod_plan_prefers_unified_diff_over_new_content_when_both_present",
+    "selfmod_plan_rejects_noop_change",
+    "selfmod_plan_rejects_unbalanced_rust_braces",
+    "tmp_sqlite_config"
+  ]
+}

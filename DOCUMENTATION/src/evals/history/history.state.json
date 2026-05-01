@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "append_history_point",
+    "append_jsonl",
+    "compute_trend_for_eval",
+    "load_history_points_for_eval",
+    "mean_score",
+    "slope_for_scores",
+    "trend_reports_insufficient_history_below_window"
+  ]
+}

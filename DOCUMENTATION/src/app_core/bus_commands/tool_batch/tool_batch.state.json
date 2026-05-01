@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "ToolBatch",
+    "progress_tool_batch",
+    "session_resume_with_tool_batch_results"
+  ]
+}

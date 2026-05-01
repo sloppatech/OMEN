@@ -1,0 +1,18 @@
+{
+  "completed": [
+    "CodeEvalCaseOutcome",
+    "Counters",
+    "code_eval_broken_apply_case",
+    "code_eval_noop_plan_case",
+    "code_eval_search_replace_case",
+    "code_eval_stale_plan_case",
+    "code_eval_unbalanced_braces_case",
+    "code_eval_valid_apply_case",
+    "compute_eval_103_code_synthesis_correctness",
+    "insert_selfmod_plan",
+    "make_temp_eval_crate",
+    "permissive_eval_security",
+    "sha256_hex",
+    "tmp_sqlite_eval_config"
+  ]
+}

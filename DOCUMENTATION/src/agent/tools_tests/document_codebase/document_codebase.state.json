@@ -1,0 +1,8 @@
+{
+  "completed": [
+    "document_codebase_renders_module_components_with_relative_links",
+    "document_codebase_summary_extract_prefers_description_section",
+    "document_codebase_summary_extracts_rust_dependencies",
+    "document_codebase_user_msg_includes_ast_when_requested"
+  ]
+}

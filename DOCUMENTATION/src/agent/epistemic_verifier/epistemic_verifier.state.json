@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "EpistemicVerifier",
+    "VerifierVerdict",
+    "is_rejection",
+    "label",
+    "new",
+    "parse_approve",
+    "parse_malformed_defaults_to_approve",
+    "parse_reject_challenge",
+    "parse_reject_externalize",
+    "parse_verdict",
+    "verify"
+  ]
+}

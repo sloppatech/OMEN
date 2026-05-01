@@ -1,0 +1,25 @@
+{
+  "completed": [
+    "config_dir",
+    "config_file",
+    "discover_theme_source_dir",
+    "docs_db_file",
+    "ensure_base_dirs",
+    "ensure_dir",
+    "fnv1a64_hex",
+    "health_logs_dir",
+    "local_db_file",
+    "logs_dir",
+    "memory_db_file",
+    "plugins_dir",
+    "project_dir_for_cwd",
+    "project_docs_db_file_for_cwd",
+    "project_id_for_cwd",
+    "project_memory_db_file_for_cwd",
+    "projects_dir",
+    "snippets_dir",
+    "sqlite_storage_db_path",
+    "system_prompt_file",
+    "themes_dir"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "completed": [
+    "ScpArtifact",
+    "SessionLastScp",
+    "get_session_last_scp_from_config",
+    "list_artifacts_from_config",
+    "parse_scp_build_output",
+    "parse_scp_build_output_extracts_fields",
+    "postgres_get_session_last_scp",
+    "postgres_init",
+    "postgres_list_artifacts",
+    "postgres_set_session_last_scp",
+    "postgres_upsert_artifact",
+    "set_session_last_scp_from_config",
+    "sqlite_get_session_last_scp",
+    "sqlite_init",
+    "sqlite_list_artifacts",
+    "sqlite_roundtrip_artifact_and_last_scp",
+    "sqlite_set_session_last_scp",
+    "sqlite_upsert_artifact",
+    "upsert_artifact_from_config",
+    "validate_ident"
+  ]
+}

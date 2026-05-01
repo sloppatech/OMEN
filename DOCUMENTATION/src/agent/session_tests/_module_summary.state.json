@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-04-13T21:08:46.777495607+00:00",
+  "input_hashes": {
+    "src/agent/session_tests/compaction_boundary/keep_recent_cut_index_prefers_user_boundary.md": "a2534db6f28745e7d0eb93d3ef32ff61c368854953fd850649a75bc5fc686180",
+    "src/agent/session_tests/compaction_boundary/make_session.md": "23a5f4070b30ec87616cc78af657e92fd5c49c65af26436bb9b971d1918e31b9",
+    "src/agent/session_tests/compaction_boundary/records_file_activity_deduped.md": "99e01ea478291aec078b0119f433ddbc49b0f225e99deebb57664a8156a72bad",
+    "src/agent/session_tests/compaction_boundary/strip_context_boundary_removes_block.md": "edf324a649d09eb56cd25e64551be365097891e73fd92f5cc16cd78e29cb389d",
+    "src/agent/session_tests/tokens/estimate_message_tokens_counts_content.md": "2a63fd8c062d6ddbbfb7a15d8b424d799ce10ab633cd595e38e3c698f2b2e580",
+    "src/agent/session_tests/tokens/estimate_tokens_is_reasonable.md": "49ca11515e95e64d9cf122232350d371e26f45f85e4eff6e7f134a6db59a470d"
+  }
+}

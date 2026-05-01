@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "DummyTool",
+    "description",
+    "execute",
+    "mcp_tools_are_callable_via_registry_call",
+    "mcp_tools_are_included_in_get_schemas",
+    "name",
+    "schema",
+    "unknown_tool_returns_unknown_message"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "completed": [
+    "CodeRepresentation",
+    "FileViewMode",
+    "ReadResult",
+    "ReadTracker",
+    "Tool",
+    "ToolCall",
+    "WebSearchState",
+    "append_error_log",
+    "check_read",
+    "check_stale",
+    "compute_hash",
+    "extract_generic_symbol",
+    "extract_go_symbol",
+    "extract_python_symbol",
+    "extract_rust_symbol",
+    "extract_structural_symbols",
+    "generate_file_focus",
+    "generate_file_map",
+    "new",
+    "normalize_absolute_path",
+    "parse_file_view_mode",
+    "parse_representation",
+    "pg_connect",
+    "record_write",
+    "reset_turn",
+    "validate_path",
+    "worker_llm_config"
+  ]
+}

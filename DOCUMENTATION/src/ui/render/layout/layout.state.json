@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "PaneLayoutRenderer",
+    "build_center_layout",
+    "build_content_layout",
+    "build_main_content_layout",
+    "build_main_layout",
+    "build_right_layout",
+    "build_tree_panel_layout",
+    "clear_background",
+    "default",
+    "new",
+    "update_artifact_dims",
+    "update_history_dims",
+    "update_input_dims"
+  ]
+}

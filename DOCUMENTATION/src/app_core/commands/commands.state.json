@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "AgentCommand",
+    "CommandResult",
+    "tool_result"
+  ]
+}

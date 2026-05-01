@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "SeenEntry",
+    "SeenSet",
+    "has_seen_source",
+    "is_duplicate",
+    "is_empty",
+    "last_basis_for",
+    "last_content_hash_for",
+    "len",
+    "new",
+    "record",
+    "reset"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-04-16T11:09:34.222698029+00:00",
+  "input_hashes": {
+    "src/ui/render/overlays/debug/draw_debug.md": "9dfc8567bf98fe8d5d147ca4eb76000e4c33ac37f05a83cf20021f7fdf1037c5",
+    "src/ui/render/overlays/docs/draw_docs_ingest_overlay.md": "263567570b37777a15f472d9896f78f0144b53a90d70459d04e613ada77cc582",
+    "src/ui/render/overlays/docs/draw_docs_root_picker_overlay.md": "a70078d1accc6039cfeadb33fb581f780ca7919f0890887a319ca1473ea867b5",
+    "src/ui/render/overlays/health/draw_health_overlay.md": "0c35449dfdb9cc9b0e072bbaf50a082f4819c05dbf0ae7d2f9355407c766f9e7",
+    "src/ui/render/overlays/pickers/draw_config_picker.md": "e50a010c80117d3a42989f640f997ec68fce6f2e22e1e727b2b020e6048d838e",
+    "src/ui/render/overlays/pickers/draw_mcp_servers.md": "99dc44b3b031a1606baeef6a81a002306eb16a60b7c5cfafe0c49b8d656c8d23",
+    "src/ui/render/overlays/pickers/draw_sessions.md": "3bdd4c433486c5cf4f2ddcc2b6a45d03ce86e0cbeec5040c45b3780550b13eb9",
+    "src/ui/render/overlays/plan/draw_plan_overlay.md": "5cab09bd1630ca345cc44d09d8e50df171afc559dc1409d1bbc062d13fb1e7f9",
+    "src/ui/render/overlays/prompts/draw_startup_prompt.md": "03bf2bdddd1c093c0d95fbb1c057d55df008d86a1627a7e813d3a42e583c2509",
+    "src/ui/render/overlays/prompts/draw_tool_inspect_overlay.md": "633256425fd7d16db910a1fdaee1162acdb5856832f076d390ffe66af851effa",
+    "src/ui/render/overlays/prompts/draw_tool_invoke_overlay.md": "7603bf979274dfba0742fbc7ef9346e9cb138c7290687bdd448b94dfac0630b2",
+    "src/ui/render/overlays/prompts/draw_tool_prompt.md": "7484b6b08972d208de6de77b12bb57d594fd9dfaa542cb1ea73548c2c186481a",
+    "src/ui/render/overlays/prompts/draw_unload_prompt.md": "bed56a3045c53c1014c67ae35445314935c7ee829aaf9043e52f7db465bb8acb",
+    "src/ui/render/overlays/security/draw_security_settings.md": "b7c7ca38666c93771670b97ad38ba574ca983eb6f6bf4fdf0d2578ec95a7b160"
+  }
+}

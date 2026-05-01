@@ -1,0 +1,21 @@
+{
+  "completed": [
+    "Menu",
+    "MenuAction",
+    "MenuBar",
+    "MenuItem",
+    "default_menus",
+    "draw_bar",
+    "fill_rect",
+    "next_item",
+    "next_menu",
+    "prev_item",
+    "prev_menu",
+    "render_dropdown",
+    "set_models",
+    "set_restrict_to_cwd_status",
+    "set_security_confirmation_status",
+    "set_themes",
+    "set_unsafe_selfmod_status"
+  ]
+}

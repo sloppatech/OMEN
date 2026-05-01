@@ -1,0 +1,10 @@
+{
+  "completed": [
+    "apply_via_git_worktree",
+    "apply_via_git_worktree_at",
+    "lexical_resolve_under",
+    "run_git",
+    "validation_diagnostics_from_commands",
+    "worktree_target_path"
+  ]
+}

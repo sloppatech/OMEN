@@ -1,0 +1,30 @@
+{
+  "completed": [
+    "Session",
+    "abort_generation",
+    "adopt_mcp_from",
+    "apply_tool_result_guards",
+    "begin_continue_turn",
+    "begin_user_turn",
+    "cancel_generation",
+    "cap_history",
+    "context_usage",
+    "detect_completion_signals",
+    "hash_args",
+    "inject_system_nudge",
+    "last_user_query",
+    "new",
+    "record_assistant_message",
+    "record_tool_result_exchange",
+    "record_tool_results_batch",
+    "set_context_assembly_config",
+    "set_context_summary",
+    "set_epistemic_policy_config",
+    "set_retrieval_context_prompt",
+    "set_structured_context_prompt",
+    "set_tool_router_prompt",
+    "set_tool_schema_allowlist",
+    "take_context_summary_if_dirty",
+    "tool_schemas_for_llm"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "Tag",
+    "extract_c_tags",
+    "extract_go_tags",
+    "extract_rust_tags",
+    "extract_tags",
+    "normalize_sig",
+    "rust_item_signature",
+    "rust_tag_query_sha256"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "Chunk",
+    "basic_chunk",
+    "chunk_document",
+    "chunk_rust",
+    "collapse_body",
+    "collect_chunks",
+    "extract_symbol_name",
+    "is_interesting_node"
+  ]
+}

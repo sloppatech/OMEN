@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "lesson_id_for_text",
+    "lesson_ids_dedupe_on_normalized_text",
+    "normalize_lesson_text",
+    "persist_lessons_from_analysis",
+    "persist_raw_lessons"
+  ]
+}

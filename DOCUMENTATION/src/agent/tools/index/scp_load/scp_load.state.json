@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "ScpLoadTool",
+    "description",
+    "execute",
+    "name",
+    "render_scp_as_prompt",
+    "render_scp_summary",
+    "schema"
+  ]
+}

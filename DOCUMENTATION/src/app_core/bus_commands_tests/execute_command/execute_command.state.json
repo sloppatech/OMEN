@@ -1,0 +1,6 @@
+{
+  "completed": [
+    "execute_command_allow_once_is_ephemeral",
+    "execute_command_allow_session_persists_command_base"
+  ]
+}

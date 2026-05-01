@@ -1,0 +1,8 @@
+{
+  "completed": [
+    "LatestEvalArtifact",
+    "handle_health_overlay",
+    "open_latest_eval_artifact",
+    "sibling_of_latest_result"
+  ]
+}

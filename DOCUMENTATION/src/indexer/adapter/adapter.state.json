@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "IndexData",
+    "IndexerAdapter",
+    "build_repo_map",
+    "compute_cache_key",
+    "extract_symbols",
+    "generate_repo_map",
+    "index_codebase",
+    "is_indexed",
+    "new",
+    "scan_directory",
+    "search_codebase",
+    "search_symbol"
+  ]
+}

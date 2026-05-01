@@ -1,0 +1,14 @@
+{
+  "completed": [
+    "Candidate",
+    "MoaCandidateOutcome",
+    "MoaSelectionReport",
+    "diff_delta_line_count",
+    "estimate_change_size",
+    "extract_tool_calls_from_chat_response",
+    "moa_candidate_system_message",
+    "select_selfmod_plan_call",
+    "selfmod_plan_tool_schema",
+    "summarize_changes"
+  ]
+}

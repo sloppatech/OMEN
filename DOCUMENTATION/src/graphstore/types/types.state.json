@@ -1,0 +1,12 @@
+{
+  "completed": [
+    "Edge",
+    "EdgeKind",
+    "FileNode",
+    "ImpactNode",
+    "NodeRef",
+    "SymbolNode",
+    "as_str",
+    "from_str"
+  ]
+}

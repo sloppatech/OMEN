@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-04-13T21:07:44.822911561+00:00",
+  "input_hashes": {
+    "src/agent/search_replace_tests/relative_indent/relative_indent_round_trip.md": "7a190a39a465c57b4dd45bb754ae0fc189de50afcca47927a4fea4a3eb8d57c5",
+    "src/agent/search_replace_tests/replace/exact_replace_works.md": "e42bb4c00ac79296c2952406e8d89257d6b1650f4fd069e960dee0cdbf418742"
+  }
+}

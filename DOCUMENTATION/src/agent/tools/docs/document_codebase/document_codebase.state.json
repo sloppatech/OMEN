@@ -1,0 +1,21 @@
+{
+  "completed": [
+    "CuratedRef",
+    "CuratedSymbol",
+    "DocCuration",
+    "DocumentCodebaseTool",
+    "FileWork",
+    "SeeAlsoMode",
+    "SeeAlsoTarget",
+    "SymbolKey",
+    "auto_see_also",
+    "description",
+    "execute",
+    "name",
+    "parse_see_also_mode",
+    "resolve_curated_targets",
+    "rust_identifiers_in_snippet",
+    "schema",
+    "select_curated_symbol"
+  ]
+}

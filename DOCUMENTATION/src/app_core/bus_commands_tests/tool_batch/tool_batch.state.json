@@ -1,0 +1,5 @@
+{
+  "completed": [
+    "tool_batch_emits_prompt_as_domain_event_when_confirmation_required"
+  ]
+}

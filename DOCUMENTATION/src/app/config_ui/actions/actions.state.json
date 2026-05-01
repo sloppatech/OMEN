@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "apply_config_to_runtime",
+    "discard_config_changes",
+    "save_all_config_changes"
+  ]
+}

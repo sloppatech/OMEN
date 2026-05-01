@@ -1,0 +1,33 @@
+{
+  "completed": [
+    "Theme",
+    "ThemeKind",
+    "assistant_msg_bg",
+    "border_active",
+    "border_inactive",
+    "comment",
+    "corporate_amber",
+    "dropdown_bg",
+    "dropdown_item",
+    "dropdown_item_defaults_to_popup_fg_when_omitted",
+    "dropdown_item_selected",
+    "dropdown_item_uses_dedicated_fg_when_present",
+    "get_bg",
+    "get_fg",
+    "get_offline_color",
+    "get_online_color",
+    "header",
+    "ibm_blue",
+    "keyword",
+    "load",
+    "load_from_dir",
+    "menu_label",
+    "menu_label_active",
+    "menubar_bg",
+    "parse_color",
+    "statusbar",
+    "string",
+    "text",
+    "user_msg_bg"
+  ]
+}

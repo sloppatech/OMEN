@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "context_explain_prefers_db_last_scp_when_present",
+    "permissive_security",
+    "scp_list_prefers_db_inventory_when_present"
+  ]
+}

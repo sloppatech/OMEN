@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "ArchonManager",
+    "command_bus",
+    "dispatch",
+    "new",
+    "run",
+    "set_vectordb",
+    "storage"
+  ]
+}

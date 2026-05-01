@@ -1,0 +1,20 @@
+{
+  "completed": [
+    "RepoMap",
+    "RepoMapConfig",
+    "Tag",
+    "build_defines",
+    "build_graph",
+    "build_references",
+    "default",
+    "estimate_tokens",
+    "generate",
+    "is_meaningful_name",
+    "load_tags",
+    "new",
+    "pagerank",
+    "rank_tags",
+    "render_map",
+    "select_tags_within_budget"
+  ]
+}

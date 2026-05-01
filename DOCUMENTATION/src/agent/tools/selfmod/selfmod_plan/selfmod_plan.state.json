@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "ChangeRecord",
+    "SelfModPlanTool",
+    "description",
+    "execute",
+    "is_rust_source_path",
+    "name",
+    "schema"
+  ]
+}

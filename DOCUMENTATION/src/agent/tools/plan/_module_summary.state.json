@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-04-13T21:12:08.589472622+00:00",
+  "input_hashes": {
+    "src/agent/tools/plan/advance_plan/AdvancePlanTool.md": "5b4946f9adf34a9cbc3172e3088b0aae0fb04e06e1db1fbab589e5c9a7f80c81",
+    "src/agent/tools/plan/advance_plan/description.md": "08b22cdb4e2a45871aed0164d0b184e1328d4f46f40045f53f91ca07adc3fc5c",
+    "src/agent/tools/plan/advance_plan/execute.md": "0b034cd69e826755262dc544979a79c06d248efa5d5cfa787d05aab874803561",
+    "src/agent/tools/plan/advance_plan/name.md": "de4b24fc2ddf239f7366680f844f9764c0d94e127902a09da66633f84a8d37fc",
+    "src/agent/tools/plan/advance_plan/schema.md": "056172b00777c86f07892a0966f0edfad5d3780238661da1740b98a5a6ccb90f",
+    "src/agent/tools/plan/create_plan/CreatePlanTool.md": "b045e8adfebfb01587740a6f28b422af58088bb6528d03a252ba59348e57b72f",
+    "src/agent/tools/plan/create_plan/description.md": "4b302082b9a09b4a2cbce9485691664f82581a88a8f7d9a6887b2cfa934c86e7",
+    "src/agent/tools/plan/create_plan/execute.md": "b242cf8111d96602f4749d0ecc0ced686d0a19b6a31d8745aaf4f2eea8fc4751",
+    "src/agent/tools/plan/create_plan/name.md": "9ae6d1e63b29164d1730b890c6728b10fb8b0dec411e7b94baca82e7cf16a489",
+    "src/agent/tools/plan/create_plan/schema.md": "8368b427ae927ba24852f1869fdea7e58ce0355d19184357bbe98da5d90fcc5a"
+  }
+}

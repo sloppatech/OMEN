@@ -1,0 +1,13 @@
+{
+  "completed": [
+    "FileReadTool",
+    "description",
+    "execute",
+    "finalize_file_view_result",
+    "generate_file_delta",
+    "generate_file_hybrid",
+    "name",
+    "render_numbered_snippet",
+    "schema"
+  ]
+}

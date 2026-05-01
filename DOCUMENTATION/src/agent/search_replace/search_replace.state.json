@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "Preproc",
+    "RelativeIndenter",
+    "ensure_trailing_newline",
+    "exact_search_and_replace",
+    "flexible_search_replace",
+    "fuzzy_block_replace",
+    "make_absolute",
+    "make_relative",
+    "new",
+    "score_window",
+    "split_lines",
+    "strip_blank_lines",
+    "try_strategy"
+  ]
+}

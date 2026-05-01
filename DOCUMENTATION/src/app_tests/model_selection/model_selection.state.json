@@ -1,0 +1,7 @@
+{
+  "completed": [
+    "decide_model_selection_loads_direct_when_none_loaded",
+    "decide_model_selection_prefers_activating_already_loaded_target",
+    "decide_model_selection_prompts_when_another_model_is_loaded"
+  ]
+}

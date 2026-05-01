@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-04-13T21:23:30.765912476+00:00",
+  "input_hashes": {
+    "src/memory/mod/MemoryItem.md": "cc0ae0c60db171bf7e8ed612b786a111c1d67f634b992eccbdfb872c12e7b301",
+    "src/memory/mod/MemoryScope.md": "0077e979e3f88c2c8bf9eafeb9bbc1cc1c6da7f1f4ce2ef547475443d057f009",
+    "src/memory/mod/MemoryTier.md": "dc5cf3394d9dcd840db4d231f3e8a516377ee9fd3fe549fcdc2e5933f0c3d036",
+    "src/memory/mod/add_item.md": "912ffd9cf90c45df3a402e6927fb3f05cba18462e713185fdd900448ccf14b5a",
+    "src/memory/mod/as_str.md": "a0f150cbff95860c5341a6455b2a71c9b1915095f2d4fb7b4b2b4b8d7ac80100",
+    "src/memory/mod/as_str_2.md": "f5707d3f848d2438029c99b9b7239ac68711150f80349477577b42ca87a1dcc1",
+    "src/memory/mod/ensure_schema.md": "58d847fbdf2014cbc02dbff420aadbfba15be451a450e94ee8b364f652b2fa85",
+    "src/memory/mod/open_db.md": "7d731868fa187b3501666478e42bfe928a8dc94ece1a96f236c4170c0ecc08f6",
+    "src/memory/mod/open_sqlite.md": "0d5eec1654f912384ac94bbd9a1cc221bea8c5d8a51a5fa5b031f52a73c4d7ac",
+    "src/memory/mod/parse.md": "a2e8d39d5d588c858320b04c44e0fe234e53e21ca2bc0fa3c148269baeccef4b",
+    "src/memory/mod/promote_tier.md": "6c1598376dad3a48e8729ce18f5abc4be3007a0c1cb448a205411a59bcdbe1b6",
+    "src/memory/mod/search_text.md": "4643cf35c1ad342f792099da7dd6df2628d20da15ae947b634b4392c9e1fffef"
+  }
+}

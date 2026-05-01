@@ -1,0 +1,15 @@
+{
+  "completed": [
+    "CapabilityRegistry",
+    "RegistryBuilder",
+    "build",
+    "builder",
+    "config",
+    "health_logs",
+    "indexer",
+    "llm",
+    "security",
+    "storage",
+    "tools"
+  ]
+}

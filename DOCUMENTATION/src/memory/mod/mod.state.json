@@ -1,0 +1,16 @@
+{
+  "completed": [
+    "MemoryItem",
+    "MemoryScope",
+    "MemoryTier",
+    "add_item",
+    "as_str",
+    "as_str_2",
+    "ensure_schema",
+    "open_db",
+    "open_sqlite",
+    "parse",
+    "promote_tier",
+    "search_text"
+  ]
+}

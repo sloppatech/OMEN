@@ -1,0 +1,10 @@
+{
+  "completed": [
+    "ImpactAnalyzeTool",
+    "description",
+    "execute",
+    "impact_analyze_suggests_targeted_tests_when_present",
+    "name",
+    "schema"
+  ]
+}

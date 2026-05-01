@@ -1,0 +1,19 @@
+{
+  "completed": [
+    "ActionContext",
+    "BufferAction",
+    "BufferActionResult",
+    "Cursor",
+    "EditEvent",
+    "EditKind",
+    "EditOutcome",
+    "EditRecord",
+    "EditorBuffer",
+    "NavigationAction",
+    "PendingEditGroup",
+    "Position",
+    "TextDelta",
+    "VisibleLine",
+    "VisualRow"
+  ]
+}

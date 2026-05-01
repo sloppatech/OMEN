@@ -1,0 +1,10 @@
+{
+  "completed": [
+    "build_section",
+    "inject_if_missing",
+    "short_hash",
+    "summarize_adrs",
+    "summarize_eval_lessons",
+    "tool_signatures"
+  ]
+}

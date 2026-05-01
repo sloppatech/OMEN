@@ -1,0 +1,9 @@
+{
+  "completed": [
+    "draw_startup_prompt",
+    "draw_tool_inspect_overlay",
+    "draw_tool_invoke_overlay",
+    "draw_tool_prompt",
+    "draw_unload_prompt"
+  ]
+}

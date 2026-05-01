@@ -78,7 +78,7 @@ The `search_replace` tool advertises itself as “Apply an Aider-style SEARCH/RE
 
 ---
 
-### [Schreibmaschine](https://github.com/tapiohavala/Schreibmaschine) *(private)* — Multi-cursor editor
+### [Schreibmaschine] *(private)* — Multi-cursor editor
 
 | | |
 |---|---|
@@ -157,6 +157,7 @@ The `read_url` tool integrates Jina's Reader API. What was taken:
 - **URL transformation** — rewrite `https://example.com/...` to `https://r.jina.ai/https://example.com/...` (when enabled) to get cleaner prose.
 - **Pragmatic fallback** — if the URL isn’t `http/https`, OMEN falls back to fetching directly.
 
+Note: due to issues with 405 messages and direct violation of "local first" principle, jina AI reader has been superceded by a local implementation.
 ---
 
 ## 2. Raided Code Patterns

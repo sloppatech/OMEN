@@ -158,6 +158,7 @@ The `read_url` tool integrates Jina's Reader API. What was taken:
 - **Pragmatic fallback** — if the URL isn’t `http/https`, OMEN falls back to fetching directly.
 
 Note: due to issues with 405 messages and direct violation of "local first" principle, jina AI reader has been superceded by a local implementation.
+
 ---
 
 ## 2. Raided Code Patterns

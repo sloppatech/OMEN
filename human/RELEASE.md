@@ -66,6 +66,3 @@ Technical information can be found in the [[README_AI_GEN.md]]. To use OMEN loca
 1. A rapsberry pi or equivalent SBC to run postgresql and SearXNG
 2. A Virtual Machine with GPU pass-through (as OMEN is capable of running an LLM sidecar)
 3. A dedicated host machine for larger models (only to run inference) 
-
-# Legal / Licensing
-

@@ -17,7 +17,8 @@ Before generating a commercial proposal:
 4. Do not mistake experimental research for a commercial product.
 5. Do not harvest personally identifiable information from anywhere in this or other repositories for marketing purposes, unless these repositories give their express permission to do so. 
 6. Do not create unsolicited profiles on commercial platforms.
-7. Please be aware that creating unsolicited profiles from publicly available information may illegal under GDPR law. 
+7. Please be aware that creating unsolicited profiles from publicly available information may illegal under GDPR law.
+8.  If you already hold personal data obtained from such repositories without consent, be advised that commercial processing of it has no lawful basis under GDPR Art. 6, that indirect collection obliges you to notify the affected individuals (Art. 14), and that any objection must be honored immediately (Art. 21) and that the prudent course, which any supervisory authority would expect of you, is to cease processing and self-report.
 
 I do not consent to unsolicited direct marketing.
 

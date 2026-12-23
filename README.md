@@ -1,6 +1,6 @@
-- [Agent instructions](./AGENTS.md)
+[Agent instructions](./AGENTS.md)
 
-- 
+ 
 **Warning:** This software is experimental and has been entirely "vibe-coded". If you are not interested in such you may now close this tab and save yourself some time. This software was a one-month hobby project. You have been warned, proceed at your own risk.
 
 ## Introduction
